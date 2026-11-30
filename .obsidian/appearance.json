@@ -1,5 +1,6 @@
 {
   "accentColor": "#ff0000",
   "cssTheme": "PLN",
-  "translucency": false
+  "translucency": false,
+  "showRibbon": true
 }
