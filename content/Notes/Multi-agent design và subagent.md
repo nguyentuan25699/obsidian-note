@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 1 · Lesson 1.4 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Mặc định là một agent. Multi-agent tốn khoảng 3–10x token và thường lâu hơn; cái mua được là độ kỹ, không phải tốc độ.
+> - Chỉ tách khi có: context pollution, việc song song độc lập, hoặc cần chuyên môn hóa (20+ tool, mode xung đột).
+> - Tách theo context, không tách theo role (planner/implementer/tester).
+> - Subagent chỉ thấy brief, nên brief phải có đủ objective, output format, tools, boundaries. Không khai báo `tools` = thừa hưởng mọi tool.
+> - Managed Agents: delegation chỉ 1 cấp, tối đa 25 child thread; subagent predefined bị ghim version.
+
 ## Định nghĩa
 
 **Multi-agent system**: nhiều instance Claude, mỗi cái có **context riêng**, phối hợp để hoàn thành một việc. Thường có một **coordinator** (lập kế hoạch, giao việc, tổng hợp) và các **subagent** (làm việc trong context riêng, chỉ trả về kết quả rút gọn).

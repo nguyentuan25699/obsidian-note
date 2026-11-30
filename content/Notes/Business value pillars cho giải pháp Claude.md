@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 1 · Lesson 1.6
 
+> [!summary] Tóm tắt 1 phút
+> - 5 pillar: cost, efficiency, performance SLA, productivity, transformation. Mỗi quyết định phải gọi tên pillar và metric chứng minh.
+> - Đo cost per completed task, không đo giá/token.
+> - Lấy free wins trước (caching, cắt token, batch), rồi mới tới trade-off (model, effort, output cap).
+> - Cache-read share trung vị khoảng 84%; dưới khoảng 80% thì nghi cache bị vỡ. Batch giảm 50% nhưng không dùng cho việc có người chờ.
+> - Làm việc cũ nhanh hơn là productivity; transformation là kết quả mà quy trình cũ không làm được.
+
 ## Định nghĩa
 
 Một giải pháp Claude được biện minh bằng **5 business value pillar**. Mỗi quyết định kiến trúc phải nêu được nó đẩy pillar nào và **metric nào chứng minh**. Nhà tài trợ (sponsor) trả tiền cho kết quả, không trả tiền cho kiến trúc.

@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 5 · Lesson 5.2
 
+> [!summary] Tóm tắt 1 phút
+> - Hallucination tập trung ở chi tiết cụ thể; càng chính xác càng rủi ro; giọng tự tin không phải tín hiệu đúng.
+> - Giới hạn kiến thức: lỗi thời, phủ không đều, thiên lệch kế thừa, không nhớ nguồn.
+> - Context rot bắt đầu từ rất lâu trước giới hạn window.
+> - Sửa đúng nguyên nhân: chi tiết bịa → kiểm chứng; trôi trong hội thoại dài → cung cấp lại context; tính toán → code execution; đồng ý với tiền đề sai → mời phản biện.
+> - Phòng thủ bằng prompt chỉ giảm xác suất → kèm red-team và least privilege.
+
 ## Định nghĩa
 
 Lỗi của LLM bắt nguồn từ **cách model hoạt động**: sinh token kế tiếp, dữ liệu huấn luyện, sức chứa context, và việc nó làm theo chỉ dẫn của ai. Xác định đúng **thuộc tính đang tác động** thì dự đoán được lỗi và chọn được cách sửa.

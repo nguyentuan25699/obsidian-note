@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 1 · Lesson 1.2
 
+> [!summary] Tóm tắt 1 phút
+> - Loop: Claude trả tool call → app chạy tool → gửi tool_result → lặp đến khi response không còn tool call.
+> - Claude không tự chạy tool. Client tool, kể cả bash, text_editor, computer, do app của bạn chạy; chỉ web_search, web_fetch, code_execution, tool_search chạy phía Anthropic.
+> - Xử lý mọi `stop_reason`. `pause_turn` nghĩa là gửi lại conversation để Claude chạy tiếp, chưa phải xong.
+> - Hành vi bắt buộc đặt trong hook (`PreToolUse` chặn hoặc sửa call, `PostToolUse` chạy sau), không đặt trong prompt.
+> - Graded outcomes của Managed Agents: grader ở context riêng chấm theo rubric; `max_iterations` mặc định 3, tối đa 20.
+
 ## Định nghĩa
 
 **Agent loop** là vòng lặp: dựng input → Claude trả lời bằng text và/hoặc **tool call** → tool chạy → kết quả gửi lại Claude → lặp lại. Vòng dừng khi Claude trả về một response **không còn tool call nào**; response đó là output cuối.

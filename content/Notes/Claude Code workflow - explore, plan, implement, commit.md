@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 7 · Lesson 7.2 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Explore → plan → implement → commit, mỗi phase một prompt riêng.
+> - Chọn mode: Manual cho code không tin cậy, Accept edits khi implement, Plan để khám phá, Auto cho session dài.
+> - Cho Claude cách tự kiểm tra: test trong prompt, `/goal`, Stop hook, verification subagent.
+> - Quy tắc phải luôn đúng → hook; PreToolUse chặn được, PostToolUse thì không.
+> - Chia sẻ cho team bằng CLAUDE.md, hooks, Skills, MCP; CI dùng `claude -p` hoặc GitHub Action.
+
 ## Định nghĩa
 
 **Explore, plan, implement, commit** tách việc đọc và lập kế hoạch khỏi việc sửa code. Claude tìm hiểu code liên quan, đề xuất kế hoạch để bạn review, rồi mới viết, test, commit. **Mỗi phase là một prompt riêng.**

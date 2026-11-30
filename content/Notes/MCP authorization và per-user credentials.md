@@ -12,6 +12,14 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.2 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - HTTP transport dùng OAuth 2.1; STDIO lấy credential từ environment.
+> - Token gắn audience của một server. Chuyển tiếp token sang dịch vụ khác là token passthrough (confused deputy).
+> - 401 = cần token; 403 `insufficient_scope` = step-up với hợp các scope.
+> - Thứ tự đăng ký client: pre-registered → CIMD → DCR (deprecated) → hỏi user.
+> - Credential theo từng user (vault); giữ secret ngoài agent: inject tại egress, proxy terminate TLS, không dựa vào `HTTP_PROXY`.
+> - Thứ tự permission: hooks → deny → ask → mode → allow → canUseTool. Kiểm soát phải thấy mọi call thì đặt trong hook.
+
 ## Định nghĩa
 
 - **Audience-bound access token**: token được cấp cho **một** MCP server, xác định bằng canonical URI của nó. Server phải **từ chối token cấp cho server khác** và **không bao giờ chuyển tiếp** token nhận được sang dịch vụ khác.

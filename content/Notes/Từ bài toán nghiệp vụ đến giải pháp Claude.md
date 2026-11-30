@@ -12,6 +12,14 @@ related:
 ---
 > CCAR-P · Domain 1 · Lesson 1.1
 
+> [!summary] Tóm tắt 1 phút
+> - Thiết kế theo process-first: map quy trình → chọn bước giao Claude → solution shape → build path → model tier → success criteria gắn với business outcome.
+> - Chỉ thay đúng bước đang hỏng. Chatbot phải tách thành nhiều task, mỗi task có prompt và eval riêng.
+> - Chọn shape đơn giản nhất chạy được: augmented LLM → workflow → agent.
+> - Build path khác nhau ở ai vận hành: Messages API (bạn tự viết loop), Agent SDK (loop chạy trong process của bạn), Managed Agents (Anthropic host).
+> - Model: Haiku rẻ và nhanh, Sonnet dùng hằng ngày, Opus cho agentic phức tạp, Fable năng lực cao nhất. Chỉnh effort thường tốt hơn đổi model.
+> - Mỗi task metric phải nối được với một business metric, không thì là vanity metric.
+
 ## Định nghĩa
 
 Thiết kế giải pháp Claude theo kiểu **process-first**: hiểu quy trình nghiệp vụ và tìm chỗ "đau" trước, rồi mới chọn model và kiến trúc. Claude chỉ nhận những bước mà nó thực sự giúp được, theo cách đơn giản nhất.

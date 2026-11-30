@@ -12,6 +12,14 @@ related:
 ---
 > CCAR-P · Domain 2 · Lesson 2.2 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - System prompt đặt role trước, rồi mới tới rule, scenario, output format; mỗi rule nên kèm lý do.
+> - Template = phần cố định + slot biến có tag. Prefill không còn được hỗ trợ từ Claude 4.6.
+> - Jailbreak: screen input bằng model nhẹ + structured output, có câu từ chối cố định, xử lý người vi phạm lặp lại.
+> - Nội dung bên thứ ba chỉ đặt trong tool_result và coi là dữ liệu không tin cậy; chỉ dẫn của bạn đặt ở user turn sau đó.
+> - Hallucination: cho phép nói "không biết", quote trước với tài liệu dài, rút claim không có quote.
+> - Chống lộ prompt không miễn phí; cách tốt nhất là không đưa chi tiết không cần.
+
 ## Định nghĩa
 
 - **System prompt role-first**: việc chính của system prompt là đặt **vai trò** của Claude (là ai, để làm gì). Rule, scenario, output format xếp lên trên vai trò đó. Trong Messages API, system prompt nằm ở tham số **`system`**, tách khỏi mảng `messages`.

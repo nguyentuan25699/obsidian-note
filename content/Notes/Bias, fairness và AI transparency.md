@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 5 · Lesson 5.5 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Bias vào từ training data, prompt/example, retrieval corpus, eval set.
+> - Fairness phải đo theo từng nhóm; bỏ tên nhóm khỏi prompt không làm output công bằng.
+> - Sửa bằng cách chuẩn hóa các yếu tố quyết định, rồi test lại với nhiều cách diễn đạt.
+> - Độ tự tin phải khớp bằng chứng; tôn trọng epistemic autonomy của user.
+> - Disclosure là trách nhiệm của builder. Watermark chỉ là một tín hiệu: có dấu không chứng minh tác giả, không có dấu gần như không chứng minh gì.
+
 ## Định nghĩa
 
 - **Inherited bias**: hệ thống dựa trên Claude **tái tạo bất cứ điều gì mà input của nó coi là bình thường**. Input gồm dữ liệu huấn luyện, prompt và example, tài liệu retrieve, test case. **Fairness chỉ tồn tại ở chỗ đã có người đo nó cho từng nhóm bị ảnh hưởng.**

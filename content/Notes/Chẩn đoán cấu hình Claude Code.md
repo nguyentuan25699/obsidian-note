@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 7 · Lesson 7.3 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Chẩn đoán từ cái đã load (`/status`, `/hooks`, `/mcp`, `/permissions`, `/doctor`), không từ file đã viết.
+> - Nhiều lỗi không báo gì: pattern Bash không khớp, matcher sai hoa thường, matcher dạng mảng làm cả file hook không load.
+> - MCP: failed (đường dẫn tương đối), disabled (chưa duyệt), connected zero tools (Reconnect, đọc stderr).
+> - Khoanh vùng bằng safe mode hoặc thư mục config sạch.
+> - Phân loại lỗi trước khi retry: 529 là tạm thời, 429 spend cap không tự hết, autocompact thrashing phải đổi input.
+
 ## Định nghĩa
 
 - Nguyên tắc: **"Chẩn đoán từ cái đã load, không từ cái bạn đã viết."** File config trên đĩa chỉ cho thấy ý định, không cho thấy hiệu lực. Hỏi session đang chạy xem nó đã load gì, nguồn nào thắng, rồi khoanh vùng nguyên nhân bằng cách tắt bớt customization.

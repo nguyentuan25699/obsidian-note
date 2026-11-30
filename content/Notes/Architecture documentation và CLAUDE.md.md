@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 6 · Lesson 6.4 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Tài liệu kiến trúc chốt 5 yếu tố: components, data flows, models, tools, boundaries, kèm lý do tồn tại của mỗi tầng.
+> - Nêu rõ agent loop chạy ở đâu: Agent SDK (hạ tầng của bạn) hay Managed Agents (hạ tầng Anthropic).
+> - MCP: dùng lại connector có sẵn; chia sẻ cho cả team bằng scope project (`.mcp.json`).
+> - CLAUDE.md chỉ ghi điều Claude không tự suy ra từ code; giữ dưới khoảng 200 dòng; mỗi chỉ dẫn đặt ở scope hẹp nhất.
+> - `@` import không giảm context; CLAUDE.md ở thư mục con load khi cần; sửa giữa session chỉ có hiệu lực sau `/compact`, `/memory` hoặc session mới.
+
 ## Định nghĩa
 
 - **Architecture description**: tài liệu nói cho kỹ sư biết các phần chính của giải pháp Claude là gì, chúng giao tiếp ra sao, mỗi phần dùng model và tool nào, ranh giới nằm đâu, và **vì sao** mỗi phần tồn tại — để team build và vận hành mà không phải mổ xẻ ngược prototype.

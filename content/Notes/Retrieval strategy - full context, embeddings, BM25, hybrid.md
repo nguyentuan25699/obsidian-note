@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.6
 
+> [!summary] Tóm tắt 1 phút
+> - Chọn theo dữ liệu và cách hỏi: embeddings khớp ý nghĩa, BM25 khớp từ chính xác.
+> - Hybrid trộn bằng weighted RRF, mặc định 80% semantic / 20% BM25; kho nhiều ID thì tăng trọng số BM25.
+> - Contextual embeddings là bước tăng lớn nhất; reranking thêm 100–200 ms mỗi query.
+> - Dữ liệu đổi nhanh hơn tốc độ dựng index → just-in-time retrieval.
+> - Tool catalog lớn áp cùng logic: `defer_loading`, giữ 3–5 tool hay dùng không defer.
+
 ## Định nghĩa
 
 Không có cách retrieval nào tốt nhất ở mọi nơi. Chọn theo **dữ liệu trong kho** (data shape) và **cách người dùng hỏi** (query pattern).

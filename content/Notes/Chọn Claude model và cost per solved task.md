@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 2 · Lesson 2.1
 
+> [!summary] Tóm tắt 1 phút
+> - So model bằng cost per solved task, không bằng giá/token.
+> - Lineup: Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5; cả bốn đều 1M context nên kích thước context không quyết định lựa chọn.
+> - Muốn giảm chi phí: hạ effort trước, đổi tier sau. Default effort khác nhau theo model và không mang sang version mới.
+> - Fast mode: cùng model, tới 2.5x tốc độ output, giá premium, không cải thiện TTFT.
+> - Giới hạn và capability đọc từ Models API. Batch giảm 50% cho mọi model đang active.
+
 ## Định nghĩa
 
 **Cost per solved task** = tổng tiền để làm xong một task **đúng**, gồm token, các lần thất bại và các lần thử lại. So sánh model bằng con số này, **không** bằng giá/token.

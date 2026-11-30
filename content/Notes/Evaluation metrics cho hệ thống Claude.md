@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 4 · Lesson 4.1
 
+> [!summary] Tóm tắt 1 phút
+> - Đo đủ 5 chiều: accuracy, latency, cost, safety, security; mỗi chiều có một ngưỡng tính được.
+> - Accuracy: exact match/F1 cho label, ROUGE-L cho tóm tắt; cosine similarity chỉ đo nhất quán, không đo đúng.
+> - Latency: gọi tên đồng hồ, dùng percentile thay cho trung bình.
+> - Cost: cost per completed task, so ở mức accuracy cố định.
+> - Safety/security: nêu detector, cỡ mẫu, trần; attack success rate là kết quả quan sát được.
+
 ## Định nghĩa
 
 **Multidimensional success criteria**: ứng dụng Claude chỉ đạt khi vượt **ngưỡng riêng, tính được** ở **từng** chiều: accuracy, latency, cost, safety, security. Một điểm tổng không chứng nhận được hệ thống, vì hệ thống có thể đạt chiều này mà trượt chiều kia.

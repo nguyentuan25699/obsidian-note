@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 4 · Lesson 4.3
 
+> [!summary] Tóm tắt 1 phút
+> - Chỉ gọi là cải thiện khi thắng baseline trên cùng eval, theo target đặt trước.
+> - Mỗi lần đổi một biến; chạy lặp để tách cải thiện thật khỏi nhiễu.
+> - Thứ tự: offline eval cho mọi thay đổi → A/B cho thay đổi lớn → monitoring liên tục.
+> - Xem kết quả theo từng segment; điểm tổng tăng có thể che một nhóm bị tụt.
+> - Managed Agents: ghim version; đổi version production đang ghim mới là release.
+
 ## Định nghĩa
 
 - **Baseline comparison**: một thay đổi chỉ được coi là cải thiện nếu **thắng phiên bản production hiện tại (baseline)** trên **cùng cách đo**, theo tiêu chí **đặt trước**. Không có điều này thì sửa prompt chỉ là đoán.

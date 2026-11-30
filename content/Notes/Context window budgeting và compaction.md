@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 2 · Lesson 2.4 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Mọi thứ dùng chung một window, kể cả tool definitions và phần đã cache; cache chỉ đổi giá.
+> - Chỉ khi riêng input vượt window mới bị 400. API không tự cắt history.
+> - Đo token: cộng cả `input_tokens`, `cache_read_input_tokens`, `cache_creation_input_tokens`.
+> - Khi trả tool result phải gửi lại thinking block nguyên vẹn, kèm signature.
+> - Session dài: server-side compaction là chính; context editing xóa tool result cũ; mỗi lần xóa hay tóm tắt làm vỡ cache từ điểm đó.
+
 ## Định nghĩa
 
 **Context window** là **một ngân sách token chung**. System prompt, tool definitions, message history (gồm tool result, ảnh, tài liệu) và output của turn (gồm extended thinking) đều rút từ cùng một quỹ.

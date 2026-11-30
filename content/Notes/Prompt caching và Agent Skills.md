@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 2 · Lesson 2.5
 
+> [!summary] Tóm tắt 1 phút
+> - TTL mặc định 5 phút (tính từ lúc bắt đầu request); TTL 1 giờ có giá write 2x. Breakpoint miễn phí, tối đa 4.
+> - Xếp prompt từ ổn định đến biến động: tools → system → reference/examples → conversation → biến của từng request.
+> - Đổi tầng nào thì mất cache tầng đó và mọi tầng sau. Không đặt timestamp tại breakpoint.
+> - Loop dài bị miss vì 20-block lookback → thêm breakpoint thứ hai.
+> - Skill là SKILL.md có `name` (tối đa 64 ký tự, không chứa "claude"/"anthropic") và `description` nêu what + when; load theo 3 mức.
+
 ## Định nghĩa
 
 - **Prompt caching**: lưu lại phần đầu (prefix) của prompt để request sau dùng lại, khỏi xử lý lại → nhanh và rẻ hơn.

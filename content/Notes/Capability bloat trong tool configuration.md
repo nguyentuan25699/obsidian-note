@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.1
 
+> [!summary] Tóm tắt 1 phút
+> - Quá nhiều tool làm agent chọn sai; độ chính xác chọn tool giảm khi load quá khoảng 30–50 tool.
+> - Gộp tool trùng, namespace theo service, scope tool cho từng agent.
+> - `allowedTools` chỉ pre-approve, không giới hạn. Cấu hình headless khép kín = allowlist + `dontAsk`.
+> - Subagent không khai báo `tools` = thừa hưởng tất cả. Ghi chú trong CLAUDE.md không giữ tool ra ngoài được.
+> - Tool search cho catalog lớn; prompt caching chỉ giảm giá, không giảm bloat.
+
 ## Định nghĩa
 
 **Capability bloat**: agent có **nhiều tool hơn công việc cần**. Tool có thể trùng nhau, không bao giờ dùng, mô tả mơ hồ, hoặc đến từ MCP server mà agent chẳng gọi. Bloat làm agent **chọn tool kém chính xác hơn**, không làm nó giỏi hơn.

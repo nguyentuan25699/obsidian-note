@@ -27,7 +27,7 @@ Sợi chỉ xuyên suốt cả 7 domain: **bắt đầu từ cách đơn giản 
 | D7 | Developer Productivity & Operational Enablement | 3 | 7% |
 
 > [!tip] Cách đọc
-> Đọc theo thứ tự domain. Mỗi note có: Định nghĩa → Chi tiết → Ví dụ (đáp án checkpoint) → **Bẫy thi** → Liên quan. Ôn nhanh trước khi thi: chỉ đọc các khối "Bẫy thi".
+> Mỗi note mở đầu bằng khối **Tóm tắt 1 phút**, sau đó là Định nghĩa → Chi tiết → Ví dụ (đáp án checkpoint) → **Bẫy thi** → Liên quan. Ôn nhanh: đọc cheat sheet của từng domain ở mục Ôn tập, rồi lướt các khối "Tóm tắt 1 phút".
 
 ## Khái niệm
 
@@ -92,6 +92,16 @@ Sợi chỉ xuyên suốt cả 7 domain: **bắt đầu từ cách đơn giản 
 3. [[Chẩn đoán cấu hình Claude Code]]
 
 ## Ôn tập
+
+Cheat sheet theo domain, mỗi trang đọc khoảng 5 phút:
+
+- [[CCAR-P cheat sheet - D1 Solution Design]]
+- [[CCAR-P cheat sheet - D2 Models, Prompting, Context]]
+- [[CCAR-P cheat sheet - D3 Integration]]
+- [[CCAR-P cheat sheet - D4 Evaluation & Optimization]]
+- [[CCAR-P cheat sheet - D5 Governance & Safety]]
+- [[CCAR-P cheat sheet - D6 Stakeholder & Lifecycle]]
+- [[CCAR-P cheat sheet - D7 Developer Productivity]]
 
 - [[CCAR-P bẫy thi tổng hợp]] — gom mọi "bẫy thi" của 38 lesson trên một trang
 - Lưu ý: model name, giá và số liệu benchmark lấy theo bài học của CertSafari (bản thân trang nguồn có chỗ dùng tên model không thống nhất). Đối chiếu với tài liệu chính thức của Anthropic trước khi thi.

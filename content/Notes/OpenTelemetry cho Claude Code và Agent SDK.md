@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 4 · Lesson 4.6 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - 3 tín hiệu (metrics, logs, traces) đều opt-in; tín hiệu không có exporter thì không gửi đi đâu.
+> - Giảm cardinality bằng cách bỏ attribute (vd `session.id`), không phải tăng interval.
+> - `blocked_on_user` dài = người duyệt chậm. `input_tokens` không gồm token đọc từ cache.
+> - Content gates: nội dung redact mặc định; raw API bodies bao hàm mọi gate khác.
+> - Cấp tổ chức: API traces gửi qua destination HTTPS cổng 443; chặn chi tiêu bằng session budget; báo cáo bằng Usage & Cost Admin API.
+
 ## Định nghĩa
 
 Claude Code và Agent SDK phát ra **3 tín hiệu OpenTelemetry (OTel) riêng biệt, opt-in**, mỗi tín hiệu có biến exporter riêng. **Tín hiệu không có exporter thì không bao giờ rời khỏi process**, bất kể bật gì khác.

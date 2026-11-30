@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.8
 
+> [!summary] Tóm tắt 1 phút
+> - Load hết definitions từ đầu tốn context và làm chọn tool kém; tool search chỉ load tool cần.
+> - Defer bằng `defer_loading: true`, nhưng mỗi request vẫn phải gửi đủ definitions.
+> - Không bao giờ defer search tool; giữ 3–5 tool hay dùng ở dạng không defer.
+> - `ENABLE_TOOL_SEARCH=auto` chỉ defer khi definitions vượt ngưỡng (10% context window).
+> - Đáng dùng khi khoảng 20+ tool; catalog nhỏ mà request nào cũng dùng thì load thẳng.
+
 ## Định nghĩa
 
 - **Monolithic strategy**: mọi tool definition load vào context ở **mọi** request, dùng hay không.

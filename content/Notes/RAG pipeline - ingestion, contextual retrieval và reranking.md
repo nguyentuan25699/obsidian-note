@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.5 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Kho dưới khoảng 200K token: đưa nguyên vào prompt + caching, chưa cần RAG.
+> - Luôn đặt `input_type` (`document`/`query`) khi embed.
+> - Contextual retrieval: gắn ngữ cảnh 50–100 token, riêng cho từng chunk, trước khi embed và trước khi index BM25.
+> - Pipeline lúc query: search cả hai index → fusion → rerank → top-k. Gộp đủ các bước giảm 67% tỉ lệ retrieval thất bại trong test của Anthropic.
+> - Citations tắt mặc định: dùng block `search_result` và bật `citations.enabled`.
+
 ## Định nghĩa
 
 - **RAG (Retrieval-Augmented Generation)**: chia kho tài liệu thành **chunk**, tạo vector (embedding) cho từng chunk, lưu vào vector database; khi có câu hỏi, lấy các chunk gần nhất đưa vào prompt.

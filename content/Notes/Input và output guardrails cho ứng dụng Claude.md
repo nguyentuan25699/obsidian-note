@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 5 · Lesson 5.1 (phần 1)
 
+> [!summary] Tóm tắt 1 phút
+> - Chọn guardrail theo kẻ tấn công: user (jailbreak) hay nội dung bên thứ ba (indirect injection).
+> - Screen input bằng Haiku + structured output; screen tự từ chối thì coi là harmful.
+> - Nội dung không tin cậy chỉ đặt trong tool_result, JSON-encode, ghi rõ nguồn.
+> - Refusal là HTTP 200 với `stop_reason: "refusal"`; rẽ nhánh theo `category`, không parse `explanation`.
+> - Haiku 5.5 không có fallback phía server.
+
 ## Định nghĩa
 
 **Guardrail** là lớp kiểm soát giữ ứng dụng Claude trong hành vi mong muốn. Nguyên tắc: **chọn guardrail theo việc xác định kẻ tấn công là ai**, xếp nhiều lớp chồng lên nhau, **không bao giờ dựa vào một lớp duy nhất**.

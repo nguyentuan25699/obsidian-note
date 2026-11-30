@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 1 · Lesson 1.3
 
+> [!summary] Tóm tắt 1 phút
+> - Câu hỏi phân biệt: ai quyết bước tiếp theo? Code quyết → workflow. Model quyết lúc chạy → agent.
+> - Mặc định là một call đã tối ưu (retrieval + example); chỉ thêm workflow hoặc agent khi đo được là một call chưa đủ.
+> - Prompt chaining (+ gate bằng code), routing, sectioning (các việc khác nhau chạy song song), voting (cùng một việc chạy nhiều lần).
+> - Orchestrator-workers dùng khi subtask chỉ quyết được lúc chạy, theo từng input.
+> - Evaluator-optimizer cần tiêu chí rõ và vòng sửa cải thiện đo được. Check theo rule (JSON hợp lệ, giới hạn ký tự) dùng gate bằng code.
+
 ## Định nghĩa
 
 - **Augmented LLM**: một model call được mở rộng bằng **retrieval, tools, memory**. Claude tự viết search query, tự chọn tool, tự quyết giữ thông tin gì. Đây là "viên gạch" của mọi pattern; pattern chỉ là cách nối các viên gạch, không thay thế nó.

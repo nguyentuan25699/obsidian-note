@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 5 · Lesson 5.3 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Hỏi tràn lan gây mệt (user duyệt 93% prompt); chỉ hỏi việc không đảo ngược được, hạ tầng dùng chung, dữ liệu ra ngoài.
+> - Thứ tự quyết định: hooks → deny → ask → mode → allow → canUseTool.
+> - Ask rule và PreToolUse hook sống qua mọi mode; bypass chỉ tác động ở bước mode.
+> - Allow trơn làm `canUseTool` không bao giờ chạy cho tool đó; `dontAsk` từ chối ngay.
+> - Managed Agents: `always_allow` / `always_ask` / `auto`; MCP mặc định `always_ask`; custom tool không có policy; deny rủi ro cao của `auto` là cuối cùng.
+
 ## Định nghĩa
 
 **Human approval checkpoint**: điểm trong permission pipeline mà một tool call **dừng lại cho đến khi một người duyệt, sửa, hoặc từ chối**. Nó chỉ tồn tại nếu **chưa có bước nào trước đó đã quyết** call đó.

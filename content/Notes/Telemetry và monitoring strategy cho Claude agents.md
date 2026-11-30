@@ -12,6 +12,14 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.4 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Trace là cây span: interaction → llm_request và tool (blocked_on_user, execution); span của subagent nằm dưới Agent tool call.
+> - Phân phối cấu hình telemetry qua managed settings; phải ghim cả exporter selector, không chỉ endpoint.
+> - `session.id` và account attributes bật mặc định → tắt nếu không dùng để giảm cardinality.
+> - Nội dung redact mặc định; bật raw API bodies là lộ tất cả.
+> - Chọn công cụ rẻ nhất trả lời được câu hỏi: usage của session, Usage & Cost API (theo workspace, không theo user), OTel (theo user, chỉ báo cáo), gateway (cưỡng chế cap).
+> - Định cỡ rate limit theo tier đúng quy mô team.
+
 ## Định nghĩa
 
 **Run-level telemetry** ghi một turn của agent thành **cây span**: span cha là turn, span con là các model request, tool call, subagent. Nhờ vậy thấy được run diễn ra thế nào và hỏng ở đâu — điều mà log request phẳng (mỗi API call một dòng) không làm được: log phẳng không biết call thuộc turn nào, agent nào gửi, hay tool đã chờ duyệt.

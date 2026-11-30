@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 6 · Lesson 6.3
 
+> [!summary] Tóm tắt 1 phút
+> - Rate limit và spend cap là trần, không phải bảo đảm. Chỉ Priority Tier có mục tiêu 99.5%, cho capacity đã cam kết trên một model version.
+> - Phân biệt: 429 rate limit (có `retry-after`), 429 spend cap (không có `retry-after`, chờ sang tháng), 400 do limit tự đặt.
+> - Sự cố xem ở status.claude.com; capacity constraint không phải outage.
+> - Retirement được báo trước ít nhất 60 ngày; Bedrock và Google Cloud tự đặt lịch riêng.
+> - Kiểm suy giảm theo thứ tự: sự cố → limit → regression đo được → dao động bình thường.
+
 ## Định nghĩa
 
 Đặt kỳ vọng của stakeholder dựa trên **trần (ceiling) và mục tiêu (target), không phải bảo đảm**. Rate limit và spend cap là **mức tối đa**, và chỉ **Priority Tier** có mục tiêu uptime.

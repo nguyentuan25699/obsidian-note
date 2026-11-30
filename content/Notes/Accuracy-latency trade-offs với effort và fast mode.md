@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 3 · Lesson 3.3
 
+> [!summary] Tóm tắt 1 phút
+> - Xác định đồng hồ trước: TTFT, tổng thời gian, tốc độ output (OTPS), hay tổng thời gian chạy agent.
+> - Streaming chỉ cải thiện TTFT. Fast mode tăng OTPS, giá cao hơn, chất lượng không đổi.
+> - Effort (`output_config.effort`) là nút chỉnh chính; effort không điều khiển độ dài câu trả lời.
+> - Chạy sweep mới trên eval của mình, so bằng cost per solved task.
+> - Chạy low effort rồi chạy lại ca lỗi ở high chỉ dùng được khi kết quả kiểm tự động được.
+
 ## Định nghĩa
 
 "Latency" có nhiều **đồng hồ** khác nhau, và mỗi đòn bẩy chỉ chỉnh được một vài đồng hồ:

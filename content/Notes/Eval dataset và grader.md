@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 4 · Lesson 4.2
 
+> [!summary] Tóm tắt 1 phút
+> - Test case = input + output + golden answer + điểm của grader.
+> - Dataset phản chiếu phân bố input thật, cộng edge case thêm có chủ đích.
+> - Nhiều case chấm tự động tốt hơn ít case chấm tay; chạy nhiều trial.
+> - Code grader cho cái kiểm được, LLM grader cho cái cần sắc thái, người dùng để hiệu chỉnh.
+> - Chấm kết quả trong môi trường, không chỉ đọc transcript.
+
 ## Định nghĩa
 
 **Eval test case** gồm: một input, output của model, một **golden answer** (đáp án chuẩn), và điểm của grader. Bạn thiết kế **dataset** qua input và golden answer, và thiết kế **framework** qua cách chấm output.

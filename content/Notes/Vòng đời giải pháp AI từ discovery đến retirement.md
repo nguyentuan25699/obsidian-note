@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 6 · Lesson 6.5
 
+> [!summary] Tóm tắt 1 phút
+> - 6 phase: discovery → design → handoff → monitoring → iteration → retirement; mỗi phase giao một artifact cho phase sau.
+> - Chọn build surface theo ai vận hành loop: Client SDK, Agent SDK, Managed Agents.
+> - Handoff: test định nghĩa thế nào là "xong", và trả lời được câu hỏi feedback loop.
+> - Iteration: capability eval leo dần, regression eval phải gần 100%; regression tụt thì fix.
+> - Retirement: tải event và file cần trước khi xóa session; file upload, memory store, vault phải xóa riêng.
+
 ## Định nghĩa
 
 Giải pháp AI **không bao giờ xong khi code chạy được**. Architect sở hữu nó từ câu hỏi "có nên tồn tại không", qua hành vi sau launch, đến lúc nghỉ hưu. **Mỗi phase giao cho phase sau một artifact cụ thể**; phase nào không gọi tên được output thì phase sau phải đoán, và các phỏng đoán quay lại thành làm lại.

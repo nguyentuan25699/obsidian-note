@@ -12,6 +12,13 @@ related:
 ---
 > CCAR-P · Domain 4 · Lesson 4.4
 
+> [!summary] Tóm tắt 1 phút
+> - Gọi tên tầng lỗi trước khi sửa: grounding, prompt, tool, hay model.
+> - Hallucination: quote trước, chạy lặp, cite-or-retract.
+> - JSON đổi cấu trúc trên input sạch = prompt thiếu quy định.
+> - Tool misuse: sửa mô tả, dùng `strict: true` và `input_examples`; không đặt chỉ dẫn trong tool_result.
+> - Model mismatch: trả effort về trước, rồi lên một tier ở effort mặc định; câu trả lời đơn giản mà chậm, đắt = model quá lớn.
+
 ## Định nghĩa
 
 **Symptom-to-layer diagnosis**: output tệ chỉ là **triệu chứng**. Phải gọi tên **tầng** gây ra nó trước khi chọn cách sửa; sửa sai tầng thì nguyên nhân thật vẫn còn.

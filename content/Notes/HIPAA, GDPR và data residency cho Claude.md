@@ -12,6 +12,14 @@ related:
 ---
 > CCAR-P · Domain 5 · Lesson 5.4 (2 phần)
 
+> [!summary] Tóm tắt 1 phút
+> - Processor phụ thuộc surface: Anthropic (API, Platform on AWS, Foundry) hay cloud provider (Bedrock, Google Cloud).
+> - ZDR = không lưu dữ liệu, nhưng vẫn nhận feature không eligible; HIPAA readiness thì trả 400.
+> - HIPAA readiness cần BAA, là vĩnh viễn, chỉ phủ đúng org đã chấp nhận và feature eligible.
+> - GDPR đến từ DPA nằm sẵn trong Commercial Terms.
+> - Residency: `inference_geo` đặt theo request, workspace geo cố định khi tạo; inference chỉ ở US giá 1.1x.
+> - FedRAMP chứng nhận môi trường (C4G, Bedrock GovCloud, Vertex Assured Workloads), không chứng nhận model.
+
 ## Định nghĩa
 
 - **Data processor** (bên xử lý dữ liệu) **phụ thuộc vào surface triển khai**:
