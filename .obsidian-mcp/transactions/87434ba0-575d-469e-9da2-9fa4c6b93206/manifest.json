@@ -1,0 +1,18 @@
+{
+  "id": "87434ba0-575d-469e-9da2-9fa4c6b93206",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:55:38.331Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Least privilege và sandboxing cho Claude agents.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "4738226122c76c7841d14fde86bd2f5cd011e8bd53aae62d144c0b2ac064a7eb",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "4738226122c76c7841d14fde86bd2f5cd011e8bd53aae62d144c0b2ac064a7eb"
+    }
+  ],
+  "completedAt": "2026-11-30T06:55:38.373Z"
+}

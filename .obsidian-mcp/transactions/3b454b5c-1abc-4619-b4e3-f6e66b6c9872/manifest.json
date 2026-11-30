@@ -1,0 +1,18 @@
+{
+  "id": "3b454b5c-1abc-4619-b4e3-f6e66b6c9872",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:35:55.045Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Chẩn đoán lỗi hệ thống Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7f75a13c8e5beadf9bff56800cea7e2c3782bb2ac677887491b908280ce48aff",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "7f75a13c8e5beadf9bff56800cea7e2c3782bb2ac677887491b908280ce48aff"
+    }
+  ],
+  "completedAt": "2026-11-30T04:35:55.073Z"
+}

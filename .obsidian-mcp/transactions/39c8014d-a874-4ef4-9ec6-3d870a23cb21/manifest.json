@@ -1,0 +1,18 @@
+{
+  "id": "39c8014d-a874-4ef4-9ec6-3d870a23cb21",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:59:30.370Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/Backend MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "a29805dc2b334cdfeee9526dd42223fef7f46804bf409480adef677049c06aa4",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "a29805dc2b334cdfeee9526dd42223fef7f46804bf409480adef677049c06aa4"
+    }
+  ],
+  "completedAt": "2026-11-30T03:59:30.409Z"
+}

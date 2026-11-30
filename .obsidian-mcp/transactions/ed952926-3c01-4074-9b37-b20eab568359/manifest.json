@@ -1,0 +1,18 @@
+{
+  "id": "ed952926-3c01-4074-9b37-b20eab568359",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:03:16.210Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Claude Code workflow - explore, plan, implement, commit.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "f7876331d07b9ae9e2c0283873483146bd6840fd35995de8222c066371fa6bce",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "f7876331d07b9ae9e2c0283873483146bd6840fd35995de8222c066371fa6bce"
+    }
+  ],
+  "completedAt": "2026-11-30T07:03:16.245Z"
+}

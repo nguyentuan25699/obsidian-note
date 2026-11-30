@@ -1,0 +1,18 @@
+{
+  "id": "1205f281-8494-41e7-8a42-46b4e350e14a",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:33:36.756Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Tool search và progressive discovery.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "5668c90a0cc83562483e932041a20afd9db4fb76fe6915dbed88202488b0bf9e",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "5668c90a0cc83562483e932041a20afd9db4fb76fe6915dbed88202488b0bf9e"
+    }
+  ],
+  "completedAt": "2026-11-30T04:33:36.790Z"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a7aea20d-c29b-4bc5-ba48-178ffc6e3ff2",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:38:11.978Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/AI/CCAR-P MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "028eeb58d801f214e992e9df14a0f02d2642b30c9fba9f9120c5f5db68897de5",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "028eeb58d801f214e992e9df14a0f02d2642b30c9fba9f9120c5f5db68897de5"
+    }
+  ],
+  "completedAt": "2026-11-30T04:38:12.014Z"
+}

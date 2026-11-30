@@ -1,0 +1,18 @@
+{
+  "id": "a3b1fe89-5186-4c4d-9fe0-308ee43c4a58",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:35:00.509Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Eval dataset và grader.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "e1aca9a6734ea23932a4f77f2da1a18f5a805e99deff31c5eb65aca3eba025bb",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "e1aca9a6734ea23932a4f77f2da1a18f5a805e99deff31c5eb65aca3eba025bb"
+    }
+  ],
+  "completedAt": "2026-11-30T04:35:00.549Z"
+}

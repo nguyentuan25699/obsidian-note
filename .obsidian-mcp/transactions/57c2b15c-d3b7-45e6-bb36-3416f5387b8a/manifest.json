@@ -1,0 +1,29 @@
+{
+  "id": "57c2b15c-d3b7-45e6-bb36-3416f5387b8a",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:31.626Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/Agentic coding MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7f4576969b2ffd96e65bea6a5f15c42e3941e8d6a2c28b5dc9dc5e792f1dda5d",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "7f4576969b2ffd96e65bea6a5f15c42e3941e8d6a2c28b5dc9dc5e792f1dda5d"
+    },
+    {
+      "path": "content/MOC/0. Agentic coding.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "7f4576969b2ffd96e65bea6a5f15c42e3941e8d6a2c28b5dc9dc5e792f1dda5d",
+      "snapshot": "1.bin"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:31.661Z"
+}

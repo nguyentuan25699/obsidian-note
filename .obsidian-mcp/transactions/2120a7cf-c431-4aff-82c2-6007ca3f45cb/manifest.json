@@ -1,0 +1,18 @@
+{
+  "id": "2120a7cf-c431-4aff-82c2-6007ca3f45cb",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:33:15.275Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/MCP, direct tools hay agent-to-agent.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "842ebd52964583f3c6effc246595c9039d8b51e636bb8fa43785ac4012fb836e",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "842ebd52964583f3c6effc246595c9039d8b51e636bb8fa43785ac4012fb836e"
+    }
+  ],
+  "completedAt": "2026-11-30T04:33:15.314Z"
+}

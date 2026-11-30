@@ -2,7 +2,7 @@
   "alwaysUpdateLinks": true,
   "showLineNumber": false,
   "newFileLocation": "current",
-  "attachmentFolderPath": "attachments",
+  "attachmentFolderPath": "content/attachments",
   "userIgnoreFilters": [
     "quartz/node_modules/",
     "quartz/docs/",

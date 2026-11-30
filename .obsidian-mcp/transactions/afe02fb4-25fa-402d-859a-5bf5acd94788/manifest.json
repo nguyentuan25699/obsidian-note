@@ -1,0 +1,18 @@
+{
+  "id": "afe02fb4-25fa-402d-859a-5bf5acd94788",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:34:36.997Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Evaluation metrics cho hệ thống Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "d3d2f11752af5d2ed6980099d762094ef20b37bcd37407ee48d95fa68d3a514c",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "d3d2f11752af5d2ed6980099d762094ef20b37bcd37407ee48d95fa68d3a514c"
+    }
+  ],
+  "completedAt": "2026-11-30T04:34:37.031Z"
+}

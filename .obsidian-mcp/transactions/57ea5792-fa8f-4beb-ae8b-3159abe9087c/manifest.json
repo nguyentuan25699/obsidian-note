@@ -1,0 +1,18 @@
+{
+  "id": "57ea5792-fa8f-4beb-ae8b-3159abe9087c",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:01:07.838Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Architecture documentation và CLAUDE.md.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "53d4b6946e99d033bace0f047a79da399f9e9a7268b87bcad8263f186f3dd32d",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "53d4b6946e99d033bace0f047a79da399f9e9a7268b87bcad8263f186f3dd32d"
+    }
+  ],
+  "completedAt": "2026-11-30T07:01:07.870Z"
+}

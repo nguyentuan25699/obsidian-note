@@ -1,0 +1,18 @@
+{
+  "id": "71dff1b2-93b6-40a2-8b94-7f6d5ccace8e",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:57:54.233Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/HIPAA, GDPR và data residency cho Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0686726bcfdd6da6b71e5b4df31aa31ba85a6356625699dfe9f755802f8b29be",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "0686726bcfdd6da6b71e5b4df31aa31ba85a6356625699dfe9f755802f8b29be"
+    }
+  ],
+  "completedAt": "2026-11-30T06:57:54.274Z"
+}

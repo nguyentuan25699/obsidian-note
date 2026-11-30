@@ -1,0 +1,68 @@
+{
+  "id": "9d6942bf-0204-454f-b812-aaf88249f131",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:58:05.462Z",
+  "snapshots": [
+    {
+      "path": "content/Logs/TOEIC-Buoi-02.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "3f421b70b3cd3353341a921cd649df39f2d469e8b77dcc28388b88694348fc76",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "3f421b70b3cd3353341a921cd649df39f2d469e8b77dcc28388b88694348fc76"
+    },
+    {
+      "path": "content/Logs/TOEIC-Buoi-2.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "3f421b70b3cd3353341a921cd649df39f2d469e8b77dcc28388b88694348fc76",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/Logs/TOEIC-Buoi-01.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "9c4faf8635966193763781fe438417925e686d74594cf9d79a6fbcffe586df94",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "7ca3cb743145cf4af241d85bd4094840d40f88be6276dc56e96df81d8a10b960",
+      "snapshot": "2.bin",
+      "committedEtag": "9c4faf8635966193763781fe438417925e686d74594cf9d79a6fbcffe586df94"
+    },
+    {
+      "path": "content/MOC/TOEIC 650 MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "e168dc3d97a44f76ff14fd9c9503215c54a9f7bfb73d73d9e533330dd45a383b",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "5c3715551e5aa91630b3461d7c106f80d94f33373c40bda5d81da691c6395d0a",
+      "snapshot": "3.bin",
+      "committedEtag": "e168dc3d97a44f76ff14fd9c9503215c54a9f7bfb73d73d9e533330dd45a383b"
+    },
+    {
+      "path": "content/Notes/TOEIC-Loi-Sai.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "86dd3c6755e614bb44f40f18733cf65e0b8902275370f54f42802cd428aaee04",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "b732b47c8200d4108bb5bff6b8e2184b0157653e654717fc6b5442a5e4cb0a1c",
+      "snapshot": "4.bin",
+      "committedEtag": "86dd3c6755e614bb44f40f18733cf65e0b8902275370f54f42802cd428aaee04"
+    }
+  ],
+  "completedAt": "2026-11-30T03:58:05.555Z"
+}

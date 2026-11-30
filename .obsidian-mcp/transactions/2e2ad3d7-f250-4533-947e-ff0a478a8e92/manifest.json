@@ -1,0 +1,18 @@
+{
+  "id": "2e2ad3d7-f250-4533-947e-ff0a478a8e92",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:59:53.613Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Truyền đạt architecture trade-offs cho stakeholder.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "27e84e14ff44f05f47f873770460fe5e0bf7667cad3dbaff1ed0a7cda578767a",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "27e84e14ff44f05f47f873770460fe5e0bf7667cad3dbaff1ed0a7cda578767a"
+    }
+  ],
+  "completedAt": "2026-11-30T06:59:53.648Z"
+}

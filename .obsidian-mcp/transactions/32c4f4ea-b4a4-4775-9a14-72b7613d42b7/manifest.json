@@ -1,0 +1,133 @@
+{
+  "id": "32c4f4ea-b4a4-4775-9a14-72b7613d42b7",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:32.577Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/Mac MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "8f7041ebd3f14f9e81b6b6763e8215e58178b381b89234257ab867836f88eaff",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "8f7041ebd3f14f9e81b6b6763e8215e58178b381b89234257ab867836f88eaff"
+    },
+    {
+      "path": "content/MOC/0. Dọn ổ đĩa Mac.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "8f7041ebd3f14f9e81b6b6763e8215e58178b381b89234257ab867836f88eaff",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/Notes/Docker và Colima.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "23fdda42e8da6e9d39ba3fa11da0dbb87411c6ee641ccaab574e178baa9db1a8",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "1bd6dda61069d963d62048abf8d061450da739e72b67901e0d876a60e8504fd0",
+      "snapshot": "2.bin",
+      "committedEtag": "23fdda42e8da6e9d39ba3fa11da0dbb87411c6ee641ccaab574e178baa9db1a8"
+    },
+    {
+      "path": "content/Notes/Dọn cache dev.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "602d493cad39bdb8b08367d56d420afebf81daaf3fbd1fc6c7fb17a6d9ad6ddb",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "2b08b844040b8171850afc96714fba3a67066ae72e1dbea8e4f5ec4c02c5410a",
+      "snapshot": "3.bin",
+      "committedEtag": "602d493cad39bdb8b08367d56d420afebf81daaf3fbd1fc6c7fb17a6d9ad6ddb"
+    },
+    {
+      "path": "content/Notes/Dọn định kỳ.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "6ed1ab19b506c9ea3401ec5d624e70eefcff66c3653e162576c4c779ff65e247",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "209307e0c819ef45b38672ad8c2b71e4bf8922240dd730189cde7e84e4f658c2",
+      "snapshot": "4.bin",
+      "committedEtag": "6ed1ab19b506c9ea3401ec5d624e70eefcff66c3653e162576c4c779ff65e247"
+    },
+    {
+      "path": "content/Notes/Dọn dữ liệu app đã gỡ.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "9a4baacd471296e63336eb86857a9931f3dafcc3f7eed1a8efb685fabb6b1b26",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "8c5e37a32b2e16470dd482967e34f0e4ef552df9279a3b45663853792ee916eb",
+      "snapshot": "5.bin",
+      "committedEtag": "9a4baacd471296e63336eb86857a9931f3dafcc3f7eed1a8efb685fabb6b1b26"
+    },
+    {
+      "path": "content/Notes/Gỡ Android.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "fdfb61062b490fc27e68c0fd7902b2f91cb01446cecac50a8adecc1d73b52a32",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "643f0ca49210cf62517199ed07e5263bdd5b5cb9499b53b9db3064e169f5fed8",
+      "snapshot": "6.bin",
+      "committedEtag": "fdfb61062b490fc27e68c0fd7902b2f91cb01446cecac50a8adecc1d73b52a32"
+    },
+    {
+      "path": "content/Notes/Kiểm tra dung lượng.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0695de5ac08fbdb050707f738175f860f59db4a520593e285ba16338e4462715",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "d4466e9b50e7125207c96a74d73f944607f23ac0f404494da9488bd2f05e9a67",
+      "snapshot": "7.bin",
+      "committedEtag": "0695de5ac08fbdb050707f738175f860f59db4a520593e285ba16338e4462715"
+    },
+    {
+      "path": "content/Notes/Nguyên tắc dọn ổ đĩa.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "a306c2f01b41f40738a633899f23ef0679db3e46f418058f1a751ba115eb4857",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "a1e822e92d9dec9e7ee7ee965e3eda62f0843874c49a7788bbde2627c6432e50",
+      "snapshot": "8.bin",
+      "committedEtag": "a306c2f01b41f40738a633899f23ef0679db3e46f418058f1a751ba115eb4857"
+    },
+    {
+      "path": "content/Notes/Sự cố khi dọn ổ đĩa.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "31e8b4eb4ed4359cdaaab9402bc4eaf168171711310ad269256b4103ad56b9ff",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "beb07c0f0f28d81b4ce1b45f0f5bd1291d072de3404b2dc947a5fa21156d0ea0",
+      "snapshot": "9.bin",
+      "committedEtag": "31e8b4eb4ed4359cdaaab9402bc4eaf168171711310ad269256b4103ad56b9ff"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:32.758Z"
+}

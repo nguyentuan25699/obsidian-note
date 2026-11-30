@@ -1,0 +1,29 @@
+{
+  "id": "dfc96371-75c2-4e40-b6fc-c9b0f8912548",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:49.417Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/TOEIC New words.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "5d73153458a417a0eef8f91fa1b174290f7935c19cb696feae1e871befc0d8f4",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "5d73153458a417a0eef8f91fa1b174290f7935c19cb696feae1e871befc0d8f4"
+    },
+    {
+      "path": "content/Notes/1. New words.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "5d73153458a417a0eef8f91fa1b174290f7935c19cb696feae1e871befc0d8f4",
+      "snapshot": "1.bin"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:49.456Z"
+}

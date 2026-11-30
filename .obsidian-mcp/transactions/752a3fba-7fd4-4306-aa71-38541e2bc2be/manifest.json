@@ -1,0 +1,18 @@
+{
+  "id": "752a3fba-7fd4-4306-aa71-38541e2bc2be",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:00:00.473Z",
+  "snapshots": [
+    {
+      "path": "content/Cách dùng vault.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "ddfb5a4b51a3a7cc2a8bd10693705371da3601f029009844555194ce32675083",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "ddfb5a4b51a3a7cc2a8bd10693705371da3601f029009844555194ce32675083"
+    }
+  ],
+  "completedAt": "2026-11-30T04:00:00.506Z"
+}

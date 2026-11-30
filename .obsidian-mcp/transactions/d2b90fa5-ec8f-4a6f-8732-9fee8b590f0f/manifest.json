@@ -1,0 +1,18 @@
+{
+  "id": "d2b90fa5-ec8f-4a6f-8732-9fee8b590f0f",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:00:24.543Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Stakeholder expectations, SLA và pilot feedback.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "06a92eba41afdfe461d196a3d2a15f7060ab967b74fdc7a8e95ffe30dbbf47eb",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "06a92eba41afdfe461d196a3d2a15f7060ab967b74fdc7a8e95ffe30dbbf47eb"
+    }
+  ],
+  "completedAt": "2026-11-30T07:00:24.585Z"
+}

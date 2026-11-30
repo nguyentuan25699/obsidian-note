@@ -1,0 +1,18 @@
+{
+  "id": "a5d3b42e-4485-4fe1-90ae-0ead4744aa67",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:31:40.318Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Telemetry và monitoring strategy cho Claude agents.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "927630156f0a00b952ed60375d3c3e4bb2b2ec9103d0e2aee57d7d6e8361c5ae",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "927630156f0a00b952ed60375d3c3e4bb2b2ec9103d0e2aee57d7d6e8361c5ae"
+    }
+  ],
+  "completedAt": "2026-11-30T04:31:40.354Z"
+}

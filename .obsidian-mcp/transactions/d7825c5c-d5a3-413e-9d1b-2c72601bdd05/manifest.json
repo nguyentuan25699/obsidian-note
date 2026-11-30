@@ -1,0 +1,42 @@
+{
+  "id": "d7825c5c-d5a3-413e-9d1b-2c72601bdd05",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:48.463Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/AZ-204 Tips.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "d95853f1b7b9d45126be21172eff43d0d83343cb75c8ffcbe9c71a2ee7eb50c4",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "d95853f1b7b9d45126be21172eff43d0d83343cb75c8ffcbe9c71a2ee7eb50c4"
+    },
+    {
+      "path": "content/Notes/Tip.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "d95853f1b7b9d45126be21172eff43d0d83343cb75c8ffcbe9c71a2ee7eb50c4",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/MOC/AZ-204 MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7cb73c8896075e4d097a3042694bd071f37a59fc1cdd2fc968fbe6bf3fd07a70",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "96dd5ddc4c1f312150ba571d8ad64339564fd4587c32274076aef713d1d633d7",
+      "snapshot": "2.bin",
+      "committedEtag": "7cb73c8896075e4d097a3042694bd071f37a59fc1cdd2fc968fbe6bf3fd07a70"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:48.522Z"
+}

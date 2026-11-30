@@ -1,0 +1,18 @@
+{
+  "id": "fb4a53cd-65fa-4e99-bc86-80eb49be6aad",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:01:37.038Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Vòng đời giải pháp AI từ discovery đến retirement.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7d4fee2728edb936c5489c36dd5cbe078a1aa708df45b57f4f5360925911e893",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "7d4fee2728edb936c5489c36dd5cbe078a1aa708df45b57f4f5360925911e893"
+    }
+  ],
+  "completedAt": "2026-11-30T07:01:37.076Z"
+}

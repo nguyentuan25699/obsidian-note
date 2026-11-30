@@ -1,0 +1,18 @@
+{
+  "id": "a5a7c8d7-27c6-47a5-ab6a-ee63b2f5d52c",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:58:29.739Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Bias, fairness và AI transparency.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "9643842591dab651c66146ff389dc7235ea41ec200bfc7457aa849522945ea4c",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "9643842591dab651c66146ff389dc7235ea41ec200bfc7457aa849522945ea4c"
+    }
+  ],
+  "completedAt": "2026-11-30T06:58:29.775Z"
+}

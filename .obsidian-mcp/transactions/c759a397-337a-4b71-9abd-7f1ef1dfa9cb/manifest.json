@@ -1,0 +1,18 @@
+{
+  "id": "c759a397-337a-4b71-9abd-7f1ef1dfa9cb",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:56:51.902Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Human approval checkpoints trong Claude Code và Agent SDK.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0c0deca45042d671be2b6abf400c840e1c5b6dd32096fe5c26f1816b8fa35281",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "0c0deca45042d671be2b6abf400c840e1c5b6dd32096fe5c26f1816b8fa35281"
+    }
+  ],
+  "completedAt": "2026-11-30T06:56:51.935Z"
+}

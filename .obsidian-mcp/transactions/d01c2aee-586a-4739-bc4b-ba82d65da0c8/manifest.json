@@ -1,0 +1,18 @@
+{
+  "id": "d01c2aee-586a-4739-bc4b-ba82d65da0c8",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:04:00.708Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Chẩn đoán cấu hình Claude Code.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "a68284674b476f2ab14a9525d26c1616a1462f12343d8616a0cd244cb452810e",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "a68284674b476f2ab14a9525d26c1616a1462f12343d8616a0cd244cb452810e"
+    }
+  ],
+  "completedAt": "2026-11-30T07:04:00.744Z"
+}

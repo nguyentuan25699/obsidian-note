@@ -1,0 +1,18 @@
+{
+  "id": "fe7b7d50-379b-46e8-abf9-2bfe850e6bff",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:59:21.467Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Discovery và requirement gathering cho giải pháp Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "9b49e62f67800847b2f417886c837eb9a21ebf2d09af491c0a1b5adc4d754b5e",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "9b49e62f67800847b2f417886c837eb9a21ebf2d09af491c0a1b5adc4d754b5e"
+    }
+  ],
+  "completedAt": "2026-11-30T06:59:21.508Z"
+}

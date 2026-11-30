@@ -1,0 +1,18 @@
+{
+  "id": "2fb9cba4-698e-49f8-96b7-ed7934c0ec11",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:59:31.415Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/Finance MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "40051b463ad20c229f279351c064b741b4e6d4b8dcec10a7526e5a6649cc91a8",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "40051b463ad20c229f279351c064b741b4e6d4b8dcec10a7526e5a6649cc91a8"
+    }
+  ],
+  "completedAt": "2026-11-30T03:59:31.457Z"
+}

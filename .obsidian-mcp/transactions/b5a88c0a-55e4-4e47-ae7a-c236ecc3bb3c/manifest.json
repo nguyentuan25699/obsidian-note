@@ -1,0 +1,18 @@
+{
+  "id": "b5a88c0a-55e4-4e47-ae7a-c236ecc3bb3c",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:25:27.453Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Augmented LLM, Workflow và Agent.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "2614ae6964d8d495de75f2d8113b1721fd42a2e56a069f03ce7760fa9bff7fba",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "2614ae6964d8d495de75f2d8113b1721fd42a2e56a069f03ce7760fa9bff7fba"
+    }
+  ],
+  "completedAt": "2026-11-30T04:25:27.492Z"
+}

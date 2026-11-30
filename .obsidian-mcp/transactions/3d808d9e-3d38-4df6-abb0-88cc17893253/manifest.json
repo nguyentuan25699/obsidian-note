@@ -1,0 +1,18 @@
+{
+  "id": "3d808d9e-3d38-4df6-abb0-88cc17893253",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:02:41.153Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Claude Code settings, scopes và permission rules.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "780271ef91336623bcd026c23182d5269a4403eb3e53a169d9b5346b68cd5db3",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "780271ef91336623bcd026c23182d5269a4403eb3e53a169d9b5346b68cd5db3"
+    }
+  ],
+  "completedAt": "2026-11-30T07:02:41.192Z"
+}

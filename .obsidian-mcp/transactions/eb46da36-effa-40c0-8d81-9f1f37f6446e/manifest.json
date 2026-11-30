@@ -1,0 +1,18 @@
+{
+  "id": "eb46da36-effa-40c0-8d81-9f1f37f6446e",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:28:53.549Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Context window budgeting và compaction.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "36da72c3a76a0e98f6c17c4dd7071814efcf70a4dbf3b3da85e149c272846442",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "36da72c3a76a0e98f6c17c4dd7071814efcf70a4dbf3b3da85e149c272846442"
+    }
+  ],
+  "completedAt": "2026-11-30T04:28:53.587Z"
+}

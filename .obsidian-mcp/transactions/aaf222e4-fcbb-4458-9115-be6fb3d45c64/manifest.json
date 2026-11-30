@@ -1,0 +1,42 @@
+{
+  "id": "aaf222e4-fcbb-4458-9115-be6fb3d45c64",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:51.296Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/SQL Data types.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "81929658459a9d214c125ffc425129623dafa31dc8cebd59c053e4a0f2ff1c9b",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "81929658459a9d214c125ffc425129623dafa31dc8cebd59c053e4a0f2ff1c9b"
+    },
+    {
+      "path": "content/Notes/Data type.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "81929658459a9d214c125ffc425129623dafa31dc8cebd59c053e4a0f2ff1c9b",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/Notes/SQL.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0905b6abc38201bb8f26750332fd51d130e76bf8e4aec6146f7aca96056225ba",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "3eea3959be17f24b06968a64acf2d797dbac8913c0128a816da6741ed95eb7c8",
+      "snapshot": "2.bin",
+      "committedEtag": "0905b6abc38201bb8f26750332fd51d130e76bf8e4aec6146f7aca96056225ba"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:51.349Z"
+}

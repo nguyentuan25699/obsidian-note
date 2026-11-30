@@ -1,0 +1,18 @@
+{
+  "id": "62e3f66e-226e-4e09-92d0-77dd9b1ee8e6",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:28:11.470Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Few-shot và Chain-of-thought prompting.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "6e888c1ff65e9635f06d9cda9f3d5252acaf40ef28679d99e50ba3668d676eb3",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "6e888c1ff65e9635f06d9cda9f3d5252acaf40ef28679d99e50ba3668d676eb3"
+    }
+  ],
+  "completedAt": "2026-11-30T04:28:11.509Z"
+}

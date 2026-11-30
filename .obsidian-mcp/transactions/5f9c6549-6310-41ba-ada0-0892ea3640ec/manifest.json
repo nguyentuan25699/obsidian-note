@@ -1,0 +1,18 @@
+{
+  "id": "5f9c6549-6310-41ba-ada0-0892ea3640ec",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:27:21.194Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Chọn Claude model và cost per solved task.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0dd18151dc02827d3491ce1e3c7c1a6334157724553b225817c983c80f1c2bf5",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "0dd18151dc02827d3491ce1e3c7c1a6334157724553b225817c983c80f1c2bf5"
+    }
+  ],
+  "completedAt": "2026-11-30T04:27:21.238Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f5cee501-322d-433b-9f18-52dbbb2d3c65",
+  "state": "committed",
+  "createdAt": "2026-11-30T07:05:16.802Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/MCP authorization và per-user credentials.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "0e55a17b69e1376fde12a659197105e6d71504b1b3a5861a30bff8a75466cfd1",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "ba07771fa34061c75f3aef0d134dd1d34b211049365a6bdcf30d4e2547f86a49",
+      "snapshot": "0.bin",
+      "committedEtag": "0e55a17b69e1376fde12a659197105e6d71504b1b3a5861a30bff8a75466cfd1"
+    }
+  ],
+  "completedAt": "2026-11-30T07:05:16.837Z"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "f69128bc-adda-45e8-a0cb-2cf6d9729bc9",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:55:11.275Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Input và output guardrails cho ứng dụng Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "4e9cbb1735d23441d813421db0326e3866a4b8eca925d34cf8b7c1e6e7ae9c9c",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "4e9cbb1735d23441d813421db0326e3866a4b8eca925d34cf8b7c1e6e7ae9c9c"
+    }
+  ],
+  "completedAt": "2026-11-30T06:55:11.331Z"
+}

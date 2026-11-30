@@ -1,0 +1,18 @@
+{
+  "id": "89ae5a1c-acb6-4029-8528-fb15c490cdba",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:26:04.592Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Multi-agent design và subagent.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7f9d949286234587e16be95ad5a991492ef485ad1ef4cffe0f6219cbc3dae505",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "7f9d949286234587e16be95ad5a991492ef485ad1ef4cffe0f6219cbc3dae505"
+    }
+  ],
+  "completedAt": "2026-11-30T04:26:04.627Z"
+}

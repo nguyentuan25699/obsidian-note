@@ -1,0 +1,18 @@
+{
+  "id": "4f957d51-2daf-41d1-8eb8-3b359c88555a",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:37:13.938Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/OpenTelemetry cho Claude Code và Agent SDK.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "437625b2308d05ea42b5b695a6bb3a034d4463b09b262802b163f45ff031a488",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "437625b2308d05ea42b5b695a6bb3a034d4463b09b262802b163f45ff031a488"
+    }
+  ],
+  "completedAt": "2026-11-30T04:37:13.971Z"
+}

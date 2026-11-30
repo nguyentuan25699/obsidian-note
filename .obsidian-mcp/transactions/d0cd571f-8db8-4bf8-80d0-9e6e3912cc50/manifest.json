@@ -1,0 +1,18 @@
+{
+  "id": "d0cd571f-8db8-4bf8-80d0-9e6e3912cc50",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:27:51.156Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/System prompt, prompt template và guardrails.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "ba93bcca1498a297ff8e6a6ab8affd182b5f03fa13cca7bd291c6a680833c9c8",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "ba93bcca1498a297ff8e6a6ab8affd182b5f03fa13cca7bd291c6a680833c9c8"
+    }
+  ],
+  "completedAt": "2026-11-30T04:27:51.194Z"
+}

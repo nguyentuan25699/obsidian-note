@@ -1,0 +1,55 @@
+{
+  "id": "11db77e5-6cc6-4216-941e-0fb69cd56513",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:58:09.458Z",
+  "snapshots": [
+    {
+      "path": "content/Logs/TOEIC-Buoi-06.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "a015122fd9382d5300e66332374f74b6e5df017161198d935217249755c784c2",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "a015122fd9382d5300e66332374f74b6e5df017161198d935217249755c784c2"
+    },
+    {
+      "path": "content/Logs/TOEIC-Buoi-6.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "a015122fd9382d5300e66332374f74b6e5df017161198d935217249755c784c2",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/MOC/TOEIC 650 MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "fb0ca70a775ab97322f2b4fbdaf0fb1e253ff53bd5701097a1495cf747e1e749",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "9587a0d9ddacbb51bf5021be0b81f57d847923f76b1222e90ea13bcc2f73b67f",
+      "snapshot": "2.bin",
+      "committedEtag": "fb0ca70a775ab97322f2b4fbdaf0fb1e253ff53bd5701097a1495cf747e1e749"
+    },
+    {
+      "path": "content/Notes/TOEIC-Loi-Sai.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "324c440b5d3d031a3734f5d0223366df90072b2b69a0c491d7b99757fc72078b",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "cba2dd00c7ef4fb3f6a1f884a1ee4467b10de44d124a9b685b9b8f8b8e39e617",
+      "snapshot": "3.bin",
+      "committedEtag": "324c440b5d3d031a3734f5d0223366df90072b2b69a0c491d7b99757fc72078b"
+    }
+  ],
+  "completedAt": "2026-11-30T03:58:09.528Z"
+}

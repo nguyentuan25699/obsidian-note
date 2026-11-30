@@ -1,0 +1,29 @@
+{
+  "id": "a934104e-125b-4f87-8c5d-340e847f637c",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:50.354Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/English Tenses.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "a199ef8e53e1358020da491d8f686a200daf246a73182832cf74466d5a13138b",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "a199ef8e53e1358020da491d8f686a200daf246a73182832cf74466d5a13138b"
+    },
+    {
+      "path": "content/Notes/2. Tenses.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "a199ef8e53e1358020da491d8f686a200daf246a73182832cf74466d5a13138b",
+      "snapshot": "1.bin"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:50.394Z"
+}

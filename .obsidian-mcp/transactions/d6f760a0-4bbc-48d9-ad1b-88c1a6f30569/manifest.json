@@ -1,0 +1,21 @@
+{
+  "id": "d6f760a0-4bbc-48d9-ad1b-88c1a6f30569",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:00:00.987Z",
+  "snapshots": [
+    {
+      "path": "content/index.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "7d9b5ebec37d533c72c4b18040979f2949f9f33250f3a35797140bd9a8c0ac01",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "cb46c6f7f57eb593362b9641b4e53a31be3d9853059adaa22b86763da31056d4",
+      "snapshot": "0.bin",
+      "committedEtag": "7d9b5ebec37d533c72c4b18040979f2949f9f33250f3a35797140bd9a8c0ac01"
+    }
+  ],
+  "completedAt": "2026-11-30T04:00:01.023Z"
+}

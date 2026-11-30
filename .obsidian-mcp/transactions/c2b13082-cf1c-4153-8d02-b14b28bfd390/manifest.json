@@ -1,0 +1,68 @@
+{
+  "id": "c2b13082-cf1c-4153-8d02-b14b28bfd390",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:01:07.545Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Node.js Event loop.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "701c3d841e93005f10b62acd02291c06c1a6d0be3633b49d3622a00f170a9346",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "701c3d841e93005f10b62acd02291c06c1a6d0be3633b49d3622a00f170a9346"
+    },
+    {
+      "path": "content/Notes/Event loop.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "701c3d841e93005f10b62acd02291c06c1a6d0be3633b49d3622a00f170a9346",
+      "snapshot": "1.bin"
+    },
+    {
+      "path": "content/MOC/Backend MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "cd03552cc697fbe90a1ea61784560c7ba632d85cd4aaa47b42ba8d12edf9dd41",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "a29805dc2b334cdfeee9526dd42223fef7f46804bf409480adef677049c06aa4",
+      "snapshot": "2.bin",
+      "committedEtag": "cd03552cc697fbe90a1ea61784560c7ba632d85cd4aaa47b42ba8d12edf9dd41"
+    },
+    {
+      "path": "content/MOC/Frontend MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "b8ee2ecae5b35813bf2b20b891e816bc92b1af25677329c785790e88bd2c8a8c",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "60013550634fc715cfc474d1b807246c4622066e9039d70feea0555d906dbb95",
+      "snapshot": "3.bin",
+      "committedEtag": "b8ee2ecae5b35813bf2b20b891e816bc92b1af25677329c785790e88bd2c8a8c"
+    },
+    {
+      "path": "content/Notes/Node.js.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "6a892db6bb52545fdba1ba98c3648f8008a5f32552ff809e5d0ecb078d4df6d9",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "4b421f97e4f7e8bc584d4ca79035d99fb86109ea9ddd8a12c463b00cd8818a41",
+      "snapshot": "4.bin",
+      "committedEtag": "6a892db6bb52545fdba1ba98c3648f8008a5f32552ff809e5d0ecb078d4df6d9"
+    }
+  ],
+  "completedAt": "2026-11-30T04:01:07.652Z"
+}

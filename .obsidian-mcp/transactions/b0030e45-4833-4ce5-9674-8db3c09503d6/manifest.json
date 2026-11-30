@@ -1,0 +1,18 @@
+{
+  "id": "b0030e45-4833-4ce5-9674-8db3c09503d6",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:36:29.323Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Tối ưu cost và latency cho Claude.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "45777a12d3591ffbb1309ed993eaa82f18be68d8413e665ff29249195b630c6a",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "45777a12d3591ffbb1309ed993eaa82f18be68d8413e665ff29249195b630c6a"
+    }
+  ],
+  "completedAt": "2026-11-30T04:36:29.360Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "9c05d8df-040d-4e41-b6c9-27e76c484f8b",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:28.633Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/TOEIC 650 MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "3d16b0fb9e913ddbe2508fac6a57017068c6ceb7e178da84248ca230da9cedf6",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "3d16b0fb9e913ddbe2508fac6a57017068c6ceb7e178da84248ca230da9cedf6"
+    },
+    {
+      "path": "content/MOC/0. TOEIC 650.md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "3d16b0fb9e913ddbe2508fac6a57017068c6ceb7e178da84248ca230da9cedf6",
+      "snapshot": "1.bin"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:28.689Z"
+}

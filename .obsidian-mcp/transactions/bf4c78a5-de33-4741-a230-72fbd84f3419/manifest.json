@@ -1,0 +1,18 @@
+{
+  "id": "bf4c78a5-de33-4741-a230-72fbd84f3419",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:59:29.831Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/Frontend MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "60013550634fc715cfc474d1b807246c4622066e9039d70feea0555d906dbb95",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "60013550634fc715cfc474d1b807246c4622066e9039d70feea0555d906dbb95"
+    }
+  ],
+  "completedAt": "2026-11-30T03:59:29.871Z"
+}

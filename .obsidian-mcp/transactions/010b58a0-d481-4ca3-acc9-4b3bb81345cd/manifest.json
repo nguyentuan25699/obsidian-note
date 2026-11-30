@@ -1,0 +1,18 @@
+{
+  "id": "010b58a0-d481-4ca3-acc9-4b3bb81345cd",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:25:04.054Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Agent loop và feedback loop.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "3503f554ede2c5776e00d86af60c651a07e9054d156c1814ca023846715ff509",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "3503f554ede2c5776e00d86af60c651a07e9054d156c1814ca023846715ff509"
+    }
+  ],
+  "completedAt": "2026-11-30T04:25:04.088Z"
+}

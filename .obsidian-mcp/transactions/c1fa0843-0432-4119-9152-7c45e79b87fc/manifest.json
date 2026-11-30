@@ -1,0 +1,18 @@
+{
+  "id": "c1fa0843-0432-4119-9152-7c45e79b87fc",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:29:23.048Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Prompt caching và Agent Skills.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "82d8b0239be1c1d6fbc6a7df7c43663823d9a9cf8dc28eda87a6115f9bcfaa49",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "82d8b0239be1c1d6fbc6a7df7c43663823d9a9cf8dc28eda87a6115f9bcfaa49"
+    }
+  ],
+  "completedAt": "2026-11-30T04:29:23.082Z"
+}

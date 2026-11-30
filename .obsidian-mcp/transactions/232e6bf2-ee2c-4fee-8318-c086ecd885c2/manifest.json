@@ -1,0 +1,18 @@
+{
+  "id": "232e6bf2-ee2c-4fee-8318-c086ecd885c2",
+  "state": "committed",
+  "createdAt": "2026-11-30T04:32:46.066Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/Retrieval strategy - full context, embeddings, BM25, hybrid.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "29bbd3cadfb5c7c80c8fe943ab3a0c6fb0d4779faa97d318c9bbf9b7c9fbf130",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "29bbd3cadfb5c7c80c8fe943ab3a0c6fb0d4779faa97d318c9bbf9b7c9fbf130"
+    }
+  ],
+  "completedAt": "2026-11-30T04:32:46.101Z"
+}

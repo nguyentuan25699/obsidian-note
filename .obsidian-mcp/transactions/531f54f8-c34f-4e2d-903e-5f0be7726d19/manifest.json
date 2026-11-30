@@ -1,0 +1,18 @@
+{
+  "id": "531f54f8-c34f-4e2d-903e-5f0be7726d19",
+  "state": "committed",
+  "createdAt": "2026-11-30T06:56:10.073Z",
+  "snapshots": [
+    {
+      "path": "content/Notes/LLM failure modes.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "5de2fbca5526427e37a05e1530e0e2c8df246b7a58eb602d2b3ae8dd9a08cc31",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "5de2fbca5526427e37a05e1530e0e2c8df246b7a58eb602d2b3ae8dd9a08cc31"
+    }
+  ],
+  "completedAt": "2026-11-30T06:56:10.106Z"
+}

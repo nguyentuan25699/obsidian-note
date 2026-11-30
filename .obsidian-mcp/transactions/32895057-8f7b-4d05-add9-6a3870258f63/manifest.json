@@ -1,0 +1,29 @@
+{
+  "id": "32895057-8f7b-4d05-add9-6a3870258f63",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:57:33.683Z",
+  "snapshots": [
+    {
+      "path": "content/MOC/CCDV-F MOC.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "c1a4a46305c2f0a677aa350f069f862214475650efcfe2b2cd7923b687000e1d",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "c1a4a46305c2f0a677aa350f069f862214475650efcfe2b2cd7923b687000e1d"
+    },
+    {
+      "path": "content/MOC/CCDV-F (Claude certified developer - foundations).md",
+      "operation": "delete",
+      "entryType": "file",
+      "phase": "applied",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33188,
+      "etag": "c1a4a46305c2f0a677aa350f069f862214475650efcfe2b2cd7923b687000e1d",
+      "snapshot": "1.bin"
+    }
+  ],
+  "completedAt": "2026-11-30T03:57:33.721Z"
+}
