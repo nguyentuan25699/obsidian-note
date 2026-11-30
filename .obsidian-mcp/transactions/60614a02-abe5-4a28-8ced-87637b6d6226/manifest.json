@@ -1,0 +1,21 @@
+{
+  "id": "60614a02-abe5-4a28-8ced-87637b6d6226",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:23.166Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Sự cố khi dọn ổ đĩa.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "beb07c0f0f28d81b4ce1b45f0f5bd1291d072de3404b2dc947a5fa21156d0ea0",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "f752018f3ebde06224246396554baa12d8f9d9a0afb91270bfd1420ce4666c73",
+      "snapshot": "0.bin",
+      "committedEtag": "beb07c0f0f28d81b4ce1b45f0f5bd1291d072de3404b2dc947a5fa21156d0ea0"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:23.204Z"
+}

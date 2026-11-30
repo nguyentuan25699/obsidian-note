@@ -1,0 +1,21 @@
+{
+  "id": "64b9c589-b95b-462b-9e9e-c712358663ab",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:22.639Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Dọn dữ liệu app đã gỡ.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "8c5e37a32b2e16470dd482967e34f0e4ef552df9279a3b45663853792ee916eb",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "90ca2f4d8a4b727041a2c1542e32109877fcc78d4acb8c898bbf21bef5c53449",
+      "snapshot": "0.bin",
+      "committedEtag": "8c5e37a32b2e16470dd482967e34f0e4ef552df9279a3b45663853792ee916eb"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:22.668Z"
+}

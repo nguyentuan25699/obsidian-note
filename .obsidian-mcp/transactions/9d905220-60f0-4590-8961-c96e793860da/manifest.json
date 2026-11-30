@@ -1,0 +1,21 @@
+{
+  "id": "9d905220-60f0-4590-8961-c96e793860da",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:23.922Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Dọn định kỳ.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "209307e0c819ef45b38672ad8c2b71e4bf8922240dd730189cde7e84e4f658c2",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "82d59f8a1415de24a433119f3473e89d9ac1874a689f9bfa3dc1273b1ceb02ee",
+      "snapshot": "0.bin",
+      "committedEtag": "209307e0c819ef45b38672ad8c2b71e4bf8922240dd730189cde7e84e4f658c2"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:23.953Z"
+}

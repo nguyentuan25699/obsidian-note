@@ -1,0 +1,21 @@
+{
+  "id": "32c0c6ea-8d8f-4027-843f-df5ce086351c",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:21.991Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Gỡ Android.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "643f0ca49210cf62517199ed07e5263bdd5b5cb9499b53b9db3064e169f5fed8",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "b74a52df33c5f160fd2f7f85a5e7efe06c0c889bd966aeff7763e4bdc3e15c83",
+      "snapshot": "0.bin",
+      "committedEtag": "643f0ca49210cf62517199ed07e5263bdd5b5cb9499b53b9db3064e169f5fed8"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:22.026Z"
+}

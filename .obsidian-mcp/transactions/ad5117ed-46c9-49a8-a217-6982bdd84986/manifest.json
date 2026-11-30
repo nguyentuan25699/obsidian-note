@@ -1,0 +1,18 @@
+{
+  "id": "ad5117ed-46c9-49a8-a217-6982bdd84986",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:08:38.577Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Kiểm tra dung lượng.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "cd00f75817ec7e93458bde2974d2f6598f32ad83de9449e688dc47f40d1e1ad9",
+      "recoverable": true,
+      "existed": false,
+      "committedEtag": "cd00f75817ec7e93458bde2974d2f6598f32ad83de9449e688dc47f40d1e1ad9"
+    }
+  ],
+  "completedAt": "2026-11-30T03:08:38.607Z"
+}

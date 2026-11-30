@@ -1,0 +1,21 @@
+{
+  "id": "316d93d8-24ff-46c3-ac33-86d29332e4d9",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:19.395Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/0. Dọn ổ đĩa Mac.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "8f7041ebd3f14f9e81b6b6763e8215e58178b381b89234257ab867836f88eaff",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "4e08fd26b2522ebc90a5d76a9207098bda29222a65efcfbfe7d376cfa608763b",
+      "snapshot": "0.bin",
+      "committedEtag": "8f7041ebd3f14f9e81b6b6763e8215e58178b381b89234257ab867836f88eaff"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:19.425Z"
+}

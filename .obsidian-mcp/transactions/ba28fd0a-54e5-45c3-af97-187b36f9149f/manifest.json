@@ -1,0 +1,21 @@
+{
+  "id": "ba28fd0a-54e5-45c3-af97-187b36f9149f",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:21.476Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Docker và Colima.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "1bd6dda61069d963d62048abf8d061450da739e72b67901e0d876a60e8504fd0",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "d802d2cf0cdaf9cff48c5f12a2dcd1013ff586b9df89069205316e66e8b277db",
+      "snapshot": "0.bin",
+      "committedEtag": "1bd6dda61069d963d62048abf8d061450da739e72b67901e0d876a60e8504fd0"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:21.515Z"
+}

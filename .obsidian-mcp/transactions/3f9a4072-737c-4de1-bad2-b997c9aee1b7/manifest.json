@@ -1,0 +1,21 @@
+{
+  "id": "3f9a4072-737c-4de1-bad2-b997c9aee1b7",
+  "state": "committed",
+  "createdAt": "2026-11-30T03:11:20.956Z",
+  "snapshots": [
+    {
+      "path": "content/3. Tools/0. Mac/Dọn cache dev.md",
+      "operation": "write",
+      "entryType": "file",
+      "phase": "applied",
+      "plannedEtag": "2b08b844040b8171850afc96714fba3a67066ae72e1dbea8e4f5ec4c02c5410a",
+      "recoverable": true,
+      "existed": true,
+      "mode": 33152,
+      "etag": "ae5ba45142a7e36d2d3e758de3f789ec6a52d60d97d9b673c7534090f82ba427",
+      "snapshot": "0.bin",
+      "committedEtag": "2b08b844040b8171850afc96714fba3a67066ae72e1dbea8e4f5ec4c02c5410a"
+    }
+  ],
+  "completedAt": "2026-11-30T03:11:20.999Z"
+}
