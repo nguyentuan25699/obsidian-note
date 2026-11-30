@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 6 · Lesson 6.1
 
 > [!summary] Tóm tắt 1 phút
-> - Discovery brief: users, needs, experience, constraints; vai trò AI chọn theo từng bước (automation, augmentation, agency).
-> - Ba câu hỏi chọn model: capabilities, speed, cost.
-> - Success criteria phải specific, measurable, achievable, relevant, và đủ nhiều chiều.
-> - Lôi ra yêu cầu ẩn trước khi build: prototype, interview, review data mẫu.
-> - Viết 5–7 acceptance test trước khi code. Description Chain: user voice → requirement → spec → AI instruction.
+> - **Testable requirement**: đủ chính xác để **người ngoài** nhìn hệ thống đã xong là nói được đạt hay trượt. Việc của discovery là biến yêu cầu mơ hồ thành loại này.
+> - Discovery brief: users, needs, experience, constraints. Vai trò AI chọn theo từng bước: automation, augmentation, hay agency.
+> - Ba câu hỏi chọn model: capabilities, speed, cost. Latency chặt, volume cao, ngân sách hạn chế thì không bắt đầu bằng model mạnh nhất + reasoning tối đa.
+> - Success criteria phải specific, measurable, achievable, relevant, và **nhiều chiều**; một target accuracy duy nhất là không đủ.
+> - Lôi yêu cầu ẩn ra **trước khi build**: prototype, interview, review data mẫu.
+> - Viết 5–7 acceptance test **trước khi code**: test định nghĩa "xong".
+> - Test đạt chưa có nghĩa yêu cầu đã đáp ứng. **Description Chain**: user voice → requirement → spec → AI instruction; test đạt mà user không hài lòng thì sửa mắt xích phía trên.
 
 ## Định nghĩa
 

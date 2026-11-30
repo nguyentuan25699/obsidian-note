@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.2
 
 > [!summary] Tóm tắt 1 phút
-> - Loop: Claude trả tool call → app chạy tool → gửi tool_result → lặp đến khi response không còn tool call.
-> - Claude không tự chạy tool. Client tool, kể cả bash, text_editor, computer, do app của bạn chạy; chỉ web_search, web_fetch, code_execution, tool_search chạy phía Anthropic.
-> - Xử lý mọi `stop_reason`. `pause_turn` nghĩa là gửi lại conversation để Claude chạy tiếp, chưa phải xong.
-> - Hành vi bắt buộc đặt trong hook (`PreToolUse` chặn hoặc sửa call, `PostToolUse` chạy sau), không đặt trong prompt.
-> - Graded outcomes của Managed Agents: grader ở context riêng chấm theo rubric; `max_iterations` mặc định 3, tối đa 20.
+> - **Agent loop**: dựng input → Claude trả text và/hoặc **tool call** → tool chạy → kết quả gửi lại bằng `tool_result` → lặp. Vòng dừng khi response **không còn tool call**; response đó là output cuối.
+> - Claude giống người quản lý chỉ ra lệnh; **việc chạy lệnh là của hệ thống bên ngoài**.
+> - Client tool, kể cả các tool có schema của Anthropic như `bash`, `text_editor`, `computer`, vẫn **do app của bạn chạy**. Chỉ `web_search`, `web_fetch`, `code_execution`, `tool_search` chạy phía Anthropic.
+> - Phải xử lý **mọi** `stop_reason`, không chỉ `end_turn`. `pause_turn` nghĩa là chưa xong: gửi lại conversation để Claude chạy tiếp.
+> - Hành vi **bắt buộc** đặt trong code (hook), không đặt trong prompt: `PreToolUse` chặn hoặc sửa call trước khi chạy, `PostToolUse` xử lý sau khi chạy.
+> - Feedback loop: agent tự chấm điểm chính mình là sai. Dùng grader ở **context riêng** chấm theo rubric (graded outcomes của Managed Agents).
+> - Luôn đặt **iteration cap** cho outcome loop: `max_iterations` mặc định 3, tối đa 20.
 
 ## Định nghĩa
 

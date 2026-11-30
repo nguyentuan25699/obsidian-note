@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.3
 
 > [!summary] Tóm tắt 1 phút
-> - Xác định đồng hồ trước: TTFT, tổng thời gian, tốc độ output (OTPS), hay tổng thời gian chạy agent.
-> - Streaming chỉ cải thiện TTFT. Fast mode tăng OTPS, giá cao hơn, chất lượng không đổi.
-> - Effort (`output_config.effort`) là nút chỉnh chính; effort không điều khiển độ dài câu trả lời.
-> - Chạy sweep mới trên eval của mình, so bằng cost per solved task.
-> - Chạy low effort rồi chạy lại ca lỗi ở high chỉ dùng được khi kết quả kiểm tự động được.
+> - "Latency" có nhiều **đồng hồ**: TTFT (chờ chữ đầu tiên), total generation time (chờ xong), OTPS (tốc độ sinh), agent elapsed time (tổng qua mọi turn và tool). Xác định đồng hồ trước khi tin một claim về latency.
+> - **Streaming** chỉ cải thiện TTFT, không làm tổng thời gian sinh nhanh hơn.
+> - **Fast mode** tăng OTPS, không giảm accuracy nhưng đắt hơn; không phải model nhỏ.
+> - **Effort** (`output_config.effort`) là nút chỉnh chính giữa chất lượng và tốc độ/chi phí. Effort không điều khiển độ dài câu trả lời; `max` effort không bảo đảm sâu hay đầy đủ. Tra cứu đơn giản của subagent → `low`.
+> - Chạy **sweep mới** trên eval của mình, không dùng setting cũ hay "theo cảm giác"; so bằng cost per solved task. Rẻ nhất mỗi attempt chưa chắc rẻ nhất mỗi task giải được khi pass rate thấp.
+> - Chạy low effort rồi chạy lại ca lỗi ở high chỉ dùng được khi kết quả **kiểm tự động được**.
 
 ## Định nghĩa
 

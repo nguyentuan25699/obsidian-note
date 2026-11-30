@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.4 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Trace là cây span: interaction → llm_request và tool (blocked_on_user, execution); span của subagent nằm dưới Agent tool call.
-> - Phân phối cấu hình telemetry qua managed settings; phải ghim cả exporter selector, không chỉ endpoint.
-> - `session.id` và account attributes bật mặc định → tắt nếu không dùng để giảm cardinality.
-> - Nội dung redact mặc định; bật raw API bodies là lộ tất cả.
-> - Chọn công cụ rẻ nhất trả lời được câu hỏi: usage của session, Usage & Cost API (theo workspace, không theo user), OTel (theo user, chỉ báo cáo), gateway (cưỡng chế cap).
-> - Định cỡ rate limit theo tier đúng quy mô team.
+> - **Run-level telemetry** ghi một turn thành **cây span**: interaction → llm_request và tool (blocked_on_user, execution); span của subagent nằm dưới Agent tool call. Log phẳng mỗi call một dòng không cho biết call thuộc turn nào, agent nào, hay tool có chờ duyệt không.
+> - Nguyên tắc: **bắt đầu từ câu hỏi monitoring, chọn công cụ rẻ nhất trả lời được nó.**
+> - Phân phối cấu hình qua managed settings; phải ghim cả **exporter selector**, không chỉ OTLP endpoint.
+> - `session.id` và account attributes **bật mặc định** → tắt nếu không dùng để giảm cardinality.
+> - Nội dung redact mặc định; bật raw API bodies là lộ tất cả, bao hàm mọi gate khác.
+> - Chọn công cụ: usage của session; Usage & Cost API (theo workspace, không theo user; `cost_report` chỉ bucket ngày); OTel (theo user, mọi provider, chỉ báo cáo); gateway (cưỡng chế cap). Dashboard hay limit của Console không bao traffic tính tiền qua Bedrock.
+> - Định cỡ rate limit theo tier của **quy mô đích**, không nhân TPM per-user của pilot nhỏ với headcount.
 
 ## Định nghĩa
 

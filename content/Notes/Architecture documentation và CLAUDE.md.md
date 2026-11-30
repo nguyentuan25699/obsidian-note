@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 6 · Lesson 6.4 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Tài liệu kiến trúc chốt 5 yếu tố: components, data flows, models, tools, boundaries, kèm lý do tồn tại của mỗi tầng.
-> - Nêu rõ agent loop chạy ở đâu: Agent SDK (hạ tầng của bạn) hay Managed Agents (hạ tầng Anthropic).
-> - MCP: dùng lại connector có sẵn; chia sẻ cho cả team bằng scope project (`.mcp.json`).
-> - CLAUDE.md chỉ ghi điều Claude không tự suy ra từ code; giữ dưới khoảng 200 dòng; mỗi chỉ dẫn đặt ở scope hẹp nhất.
-> - `@` import không giảm context; CLAUDE.md ở thư mục con load khi cần; sửa giữa session chỉ có hiệu lực sau `/compact`, `/memory` hoặc session mới.
+> - **Architecture description** cho kỹ sư biết 5 yếu tố: components, data flows, models, tools, boundaries, kèm **vì sao** mỗi phần tồn tại, để build và vận hành mà không phải mổ xẻ prototype. Không thêm tầng mà không ghi các phương án rẻ hơn đã thử.
+> - Nêu rõ agent loop chạy ở đâu: Agent SDK (process bạn vận hành) hay Managed Agents (không phải hạ tầng của bạn).
+> - Tăng effort không giảm cost hay latency; muốn giảm thì chọn class model nhỏ hơn. Xử lý `refusal`; đừng retry lỗi cấu hình 400.
+> - MCP: dùng lại connector có sẵn, không viết lại thành custom tool; chia sẻ cho team bằng scope **project** (`.mcp.json`).
+> - **CLAUDE.md**: file Claude Code tự đọc đầu mỗi session, như briefing cho đồng đội mới. Chỉ ghi điều Claude không tự suy ra từ code; giữ dưới khoảng 200 dòng; mỗi chỉ dẫn đặt ở scope hẹp nhất.
+> - Tách bằng `@` import **không** giảm context; chỉ path-scoped rule mới hoãn việc load. CLAUDE.md ở thư mục con load khi cần, không phải lúc khởi động.
+> - Sửa giữa session không đổi hành vi turn kế tiếp; chỉ có hiệu lực sau `/compact`, `/memory` hoặc session mới.
 
 ## Định nghĩa
 

@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.5
 
 > [!summary] Tóm tắt 1 phút
-> - Câu hỏi trung tâm: ai quyết các subtask? Designer quyết lúc build (chaining, routing, parallelization) hay model quyết lúc chạy (orchestrator-workers).
-> - Chaining đổi latency lấy accuracy, không nhanh hơn.
-> - Orchestrator-workers tốn N+1 call; có thể ghép orchestrator mạnh với worker rẻ.
-> - Khớp giải pháp với nguyên nhân: nhiều call nhỏ → programmatic tool calling; context lẫn lộn → subagent; việc bulk không ai chờ → Message Batches.
-> - Context window to hơn không chữa được context lộn xộn.
+> - **Task decomposition**: chia yêu cầu khó thành subtask, mỗi subtask có call, prompt, tool set hoặc model riêng. Lợi: mỗi phần được tập trung hơn. Giá: thêm call là thêm latency và token, và mỗi lần bàn giao có thể mất context.
+> - Câu hỏi trung tâm: **ai quyết các subtask?** Chaining, routing, parallelization: designer cố định lúc build. Orchestrator-workers: model quyết theo từng input lúc chạy.
+> - Chaining chạy tuần tự nên **không nhanh hơn**; nó đổi latency lấy accuracy.
+> - Routing cần phân loại chính xác và chọn model có chủ đích cho từng nhánh.
+> - Agent song song mua coverage và độ tin cậy, không mua tốc độ hay tiết kiệm. Orchestrator-workers tốn N+1 call; có thể ghép orchestrator mạnh với worker rẻ.
+> - Khớp giải pháp với nguyên nhân: nhiều call tool nhỏ → programmatic tool calling; context lẫn lộn → subagent hoặc lọc phía code; việc bulk không ai chờ → Message Batches (Batches không thay được tool loop chặt).
+> - Context window to hơn **không chữa** context lộn xộn. Subagent không khai báo `tools` thì mất scoping.
 
 ## Định nghĩa
 

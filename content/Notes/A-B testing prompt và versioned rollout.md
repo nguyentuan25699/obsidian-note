@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 4 · Lesson 4.3
 
 > [!summary] Tóm tắt 1 phút
-> - Chỉ gọi là cải thiện khi thắng baseline trên cùng eval, theo target đặt trước.
-> - Mỗi lần đổi một biến; chạy lặp để tách cải thiện thật khỏi nhiễu.
-> - Thứ tự: offline eval cho mọi thay đổi → A/B cho thay đổi lớn → monitoring liên tục.
-> - Xem kết quả theo từng segment; điểm tổng tăng có thể che một nhóm bị tụt.
-> - Managed Agents: ghim version; đổi version production đang ghim mới là release.
+> - **Baseline comparison**: thay đổi chỉ là cải thiện khi **thắng bản production hiện tại** trên cùng cách đo, theo tiêu chí đặt trước; không thì sửa prompt chỉ là đoán.
+> - **Target** là vạch số cụ thể (dựa trên benchmark, thí nghiệm trước, chuyên gia), đặt **trước** khi chạy để không bị dời theo kết quả.
+> - Eval suite làm baseline: chạy bản production trên bộ task cố định, ghi latency, token, cost/task, tỉ lệ lỗi; ứng viên so với bản ghi này.
+> - Mỗi lần đổi **một biến**; chạy lặp để tách cải thiện thật khỏi nhiễu. Độ tự tin tự chấm cao hơn không có nghĩa prompt chính xác hơn.
+> - Thứ tự: offline eval cho **mọi** thay đổi → A/B live cho thay đổi lớn → monitoring liên tục. Live A/B không phải bước kiểm tra đầu tiên.
+> - Xem kết quả **theo từng segment**: điểm tổng bằng hoặc tốt hơn vẫn có thể che một nhóm bị tụt.
+> - Managed Agents: agent ID trần không an toàn ở production → **ghim version**; đổi version đang ghim mới là release.
 
 ## Định nghĩa
 

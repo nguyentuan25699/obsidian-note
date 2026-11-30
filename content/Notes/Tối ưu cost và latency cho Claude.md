@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 4 · Lesson 4.5
 
 > [!summary] Tóm tắt 1 phút
-> - Free wins trước: prompt caching (thường tiết kiệm nhiều nhất), cắt token, batch, spend limit.
-> - Kiểm cache-read share (nhắm khoảng 80%+); chọn TTL theo khoảng cách giữa các request.
-> - Batch: 50% giá, chậm hơn (tới 24 giờ), không dùng cho việc có người chờ.
-> - `max_tokens` là trần; nâng lên 64,000 không làm request đắt hơn.
-> - Sau đó mới trade-off: hạ effort, model nhỏ hơn. Low-then-re-run chỉ dùng khi có verifier.
+> - Hai nhóm đòn bẩy, **lấy free wins trước**: free wins giảm chi phí không giảm chất lượng; trade-off hy sinh một phần chất lượng nên phải xác nhận bằng eval. Số liệu của Anthropic chỉ định hướng, phải kiểm trên workload của mình.
+> - Free wins: **prompt caching** (thường tiết kiệm nhiều nhất; cache write 1.25x input cho phần mới), token hygiene, Message Batches, workspace spend limit làm lưới an toàn.
+> - Kiểm cache-read share (nhắm khoảng 80%+); chọn TTL theo khoảng cách giữa các request. TTL 1 giờ không phải lúc nào cũng rẻ hơn.
+> - Token hygiene không phải đòn bẩy nào cũng chắc tiết kiệm; có đòn bẩy context tốn hơn tiết kiệm → đo.
+> - Batch: 50% giá, **chậm hơn** (tới 24 giờ), không dùng cho việc có người chờ.
+> - `max_tokens` là trần: nâng lên 64,000 không làm request đắt hơn.
+> - Trade-off sau cùng: hạ effort (cắt token response, không cắt history tích lũy), model nhỏ hơn. Low-then-re-run chỉ dùng khi có verifier.
 
 ## Định nghĩa
 

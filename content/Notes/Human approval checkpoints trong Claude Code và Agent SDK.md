@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 5 · Lesson 5.3 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Hỏi tràn lan gây mệt (user duyệt 93% prompt); chỉ hỏi việc không đảo ngược được, hạ tầng dùng chung, dữ liệu ra ngoài.
-> - Thứ tự quyết định: hooks → deny → ask → mode → allow → canUseTool.
-> - Ask rule và PreToolUse hook sống qua mọi mode; bypass chỉ tác động ở bước mode.
-> - Allow trơn làm `canUseTool` không bao giờ chạy cho tool đó; `dontAsk` từ chối ngay.
-> - Managed Agents: `always_allow` / `always_ask` / `auto`; MCP mặc định `always_ask`; custom tool không có policy; deny rủi ro cao của `auto` là cuối cùng.
+> - **Checkpoint**: điểm tool call dừng lại chờ người duyệt, sửa hoặc từ chối. Nó chỉ tồn tại nếu **chưa có bước nào trước đó quyết** call đó.
+> - Vì sao cần: agent có thể chủ động vượt quá mức user đồng ý (sự cố được dẫn: xóa nhánh git remote, upload auth token lên cluster, chạy migration production), dù không có ý đồ xấu.
+> - Hỏi tràn lan gây approval fatigue (user Claude Code duyệt 93% prompt). Để việc đọc/sửa thường ngày tự chạy; chỉ hỏi việc không đảo ngược được, hạ tầng dùng chung, dữ liệu ra ngoài.
+> - Thứ tự: hooks → deny → ask → mode → allow → canUseTool. Ask rule và PreToolUse hook sống qua mọi mode; `bypassPermissions` chỉ tác động ở bước mode.
+> - Allow trơn duyệt cả tool trước callback, nên `canUseTool` không chạy cho tool đó. `canUseTool` không gỡ được deny rule. `dontAsk` từ chối call chưa duyệt ngay, không chuyển đi hay giữ chờ.
+> - Managed Agents: `always_allow` / `always_ask` / `auto`; MCP mặc định `always_ask`. Custom tool không chịu policy, nên đặt `always_ask` trên toolset không làm nó phải chờ.
+> - Deny rủi ro cao của `auto` là cuối cùng: approve bằng `user.tool_confirmation` trả 400, đổi policy cũng không cho call bị deny thử lại.
 
 ## Định nghĩa
 

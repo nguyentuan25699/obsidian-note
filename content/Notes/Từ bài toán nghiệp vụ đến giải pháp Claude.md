@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.1
 
 > [!summary] Tóm tắt 1 phút
-> - Thiết kế theo process-first: map quy trình → chọn bước giao Claude → solution shape → build path → model tier → success criteria gắn với business outcome.
-> - Chỉ thay đúng bước đang hỏng. Chatbot phải tách thành nhiều task, mỗi task có prompt và eval riêng.
-> - Chọn shape đơn giản nhất chạy được: augmented LLM → workflow → agent.
-> - Build path khác nhau ở ai vận hành: Messages API (bạn tự viết loop), Agent SDK (loop chạy trong process của bạn), Managed Agents (Anthropic host).
-> - Model: Haiku rẻ và nhanh, Sonnet dùng hằng ngày, Opus cho agentic phức tạp, Fable năng lực cao nhất. Chỉnh effort thường tốt hơn đổi model.
-> - Mỗi task metric phải nối được với một business metric, không thì là vanity metric.
+> - **Process-first**: hiểu quy trình và tìm chỗ "đau" trước, chọn model và kiến trúc sau. 6 bước theo thứ tự: map process → chọn bước giao Claude → solution shape → build path → model tier → success criteria gắn business outcome.
+> - Đáp án đúng thường chỉ **thay đúng bước đang hỏng**, không dựng lại cả quy trình quanh LLM.
+> - Chatbot không phải "một task, một prompt, một điểm chất lượng": phải tách thành nhiều task (phân loại, tra cứu, trả lời…), mỗi task có prompt và eval riêng.
+> - Solution shape: chọn **cái đơn giản nhất chạy được**, theo thứ tự augmented LLM → workflow → agent. Quy trình chạm nhiều hệ thống không tự động có nghĩa là cần agent.
+> - Build path khác nhau ở **ai vận hành runtime**: Messages API (bạn tự viết loop), Agent SDK (loop chạy trong process của bạn), Managed Agents (Anthropic host). Agent SDK và Managed Agents không thay thế được cho nhau.
+> - Model tier: Haiku rẻ và nhanh (hợp cả hội thoại nhanh khi ngân sách chặt), Sonnet dùng hằng ngày, Opus cho agentic phức tạp, Fable năng lực cao nhất. Muốn giảm chi phí thì chỉnh effort thường tốt hơn đổi model.
+> - Success criteria: metric của từng task phải nối được với một business metric; không nối được thì là vanity metric.
 
 ## Định nghĩa
 

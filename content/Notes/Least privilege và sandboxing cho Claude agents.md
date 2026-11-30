@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 5 · Lesson 5.1 (phần 2)
 
 > [!summary] Tóm tắt 1 phút
-> - Giả định sẽ có lúc injection thành công → chỉ cấp đúng tool, đường dẫn, credential mà task cần.
-> - Permission rule cho Bash khớp chữ nguyên văn: đường dẫn đầy đủ và `bash -c` vượt qua được.
-> - Sandbox (Seatbelt trên macOS, bubblewrap trên Linux) cưỡng chế filesystem và network cho lệnh Bash; mặc định vẫn đọc được gần cả máy.
-> - Sandbox không phủ tool Read/Edit/Write/WebFetch, hooks, local MCP.
-> - Deny credential đặt ở user hoặc managed settings, không đặt ở project.
+> - Guardrail ở prompt **sớm muộn gì cũng bị vượt**. **Least privilege** giới hạn thiệt hại: agent chỉ giữ đúng tool, đường dẫn, credential mà task cần. Nguyên tắc này cũng chống lỗi của chính agent.
+> - Permission rule cho Bash khớp chữ nguyên văn: deny `Bash(rm *)` không chặn mọi cách xóa, vì đường dẫn đầy đủ hay `bash -c` vượt qua được. Kiểm wildcard và khoảng trắng; mặc định deny, mở hẹp.
+> - **Sandbox** (Seatbelt trên macOS, bubblewrap trên Linux) cưỡng chế filesystem và network cho lệnh Bash, **bất kể lệnh viết thế nào**. Mặc định vẫn đọc được gần cả máy.
+> - Sandbox **chỉ phủ Bash**: không phủ tool Read/Edit/Write/WebFetch, hooks, local MCP, helper. `denyRead` không giới hạn tool Read; `allowedDomains` không giới hạn WebFetch.
+> - Coi chừng `excludedCommands` và việc xin chạy lại ngoài sandbox.
+> - Deny credential đặt ở user hoặc managed settings; project settings không làm yếu được ranh giới.
 
 ## Định nghĩa
 

@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 4 · Lesson 4.4
 
 > [!summary] Tóm tắt 1 phút
-> - Gọi tên tầng lỗi trước khi sửa: grounding, prompt, tool, hay model.
-> - Hallucination: quote trước, chạy lặp, cite-or-retract.
-> - JSON đổi cấu trúc trên input sạch = prompt thiếu quy định.
-> - Tool misuse: sửa mô tả, dùng `strict: true` và `input_examples`; không đặt chỉ dẫn trong tool_result.
-> - Model mismatch: trả effort về trước, rồi lên một tier ở effort mặc định; câu trả lời đơn giản mà chậm, đắt = model quá lớn.
+> - Output tệ chỉ là **triệu chứng**: gọi tên **tầng** gây ra trước khi sửa, vì sửa sai tầng thì nguyên nhân vẫn còn. Dạng nên dùng: bảng triệu chứng → nguyên nhân khả dĩ → cách sửa.
+> - 4 tầng: **grounding** (nói điều input không hỗ trợ), **prompt** (làm đúng chỉ dẫn nhưng chỉ dẫn sai ý), **tools** (mô tả/schema bắt model đoán), **model** (sai cỡ với task).
+> - Hallucination, nhất là con số trong RAG: giới hạn vào tài liệu, quote trước, cho phép "không biết", chạy lặp, cite-or-retract.
+> - JSON đổi key hoặc cấu trúc trên input sạch là **prompt thiếu quy định**, không phải hallucination.
+> - Tool misuse: viết lại mô tả theo "khi nào dùng", dùng `strict: true` và `input_examples`; không đặt chỉ dẫn trong `tool_result`.
+> - Chất lượng giảm: đừng nhảy ngay lên model lớn; trả effort về trước, rồi lên **một** tier ở effort mặc định. Câu trả lời đơn giản mà chậm, đắt = model quá cỡ.
+> - Rate limit làm request **thất bại**, không làm output đổi hình dạng.
 
 ## Định nghĩa
 

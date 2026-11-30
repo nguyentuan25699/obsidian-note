@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 2 · Lesson 2.5
 
 > [!summary] Tóm tắt 1 phút
-> - TTL mặc định 5 phút (tính từ lúc bắt đầu request); TTL 1 giờ có giá write 2x. Breakpoint miễn phí, tối đa 4.
-> - Xếp prompt từ ổn định đến biến động: tools → system → reference/examples → conversation → biến của từng request.
-> - Đổi tầng nào thì mất cache tầng đó và mọi tầng sau. Không đặt timestamp tại breakpoint.
-> - Loop dài bị miss vì 20-block lookback → thêm breakpoint thứ hai.
-> - Skill là SKILL.md có `name` (tối đa 64 ký tự, không chứa "claude"/"anthropic") và `description` nêu what + when; load theo 3 mức.
+> - **Prompt caching** lưu phần đầu (prefix) của prompt đến một **breakpoint** (`cache_control`, hoặc automatic caching tự đặt) để request sau dùng lại → nhanh và rẻ hơn. Hợp với nhiều example, context nền lớn, việc lặp lại, hội thoại nhiều turn.
+> - TTL mặc định 5 phút, tính từ **lúc bắt đầu** request; TTL 1 giờ có giá write 2x. Breakpoint **không tốn tiền**, tối đa 4 (automatic và explicit dùng chung giới hạn 4 slot và 20-block lookback).
+> - Xếp prompt từ ổn định đến biến động: tools → system → reference/examples → conversation → biến của từng request. Đổi tầng nào thì mất cache tầng đó và mọi tầng sau.
+> - Sửa tool definitions mới mất toàn bộ cache; đổi `tool_choice` chỉ mất cache phần messages. Không đặt giá trị thay đổi (vd timestamp) tại breakpoint.
+> - Loop dài bị miss dù chưa hết hạn là do 20-block lookback → thêm breakpoint thứ hai.
+> - **Agent Skill**: thư mục có SKILL.md (instruction + metadata) và resource tùy chọn; load theo nhu cầu qua nhiều cuộc chat, theo 3 mức. Khác prompt là chỉ dẫn một lần trong một chat.
+> - `name` tối đa 64 ký tự, cấm "claude"/"anthropic" ở bất kỳ đâu; `description` phải nêu cả **what** và **when**. Custom Skill trên claude.ai chỉ dành cho người upload.
 
 ## Định nghĩa
 

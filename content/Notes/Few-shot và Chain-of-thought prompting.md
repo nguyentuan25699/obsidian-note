@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 2 · Lesson 2.3
 
 > [!summary] Tóm tắt 1 phút
-> - Leo từng bậc: zero-shot → one-shot → few-shot.
-> - Example phải relevant, diverse, structured; mọi chi tiết trong example đều có thể bị bắt chước.
-> - Label drift sửa bằng nhiều example đa dạng có tag; tăng độ phủ chứ không thêm example cùng loại.
-> - CoT có 3 mức: basic → guided → structured (tag riêng cho reasoning và answer).
-> - Thinking block là bản tóm tắt, có thể rỗng; cần audit đầy đủ suy luận thì dùng CoT thủ công.
-> - Tài liệu dài: đặt tài liệu lên đầu, câu hỏi để sau, yêu cầu quote trước.
+> - Leo từng bậc: **zero-shot** (chỉ instruction) → **one-shot** (khi format, tone dễ "cho xem" hơn "mô tả") → **few-shot** (khi một example vẫn thiếu nhất quán, hoặc pattern tinh tế, nhiều edge case).
+> - Example phải relevant, diverse, structured (bọc trong tag). Mọi chi tiết trong example đều có thể bị bắt chước.
+> - **Label drift** là vấn đề format: sửa bằng nhiều example đa dạng có tag, không sửa bằng giải thích thêm.
+> - Classifier không ổn định cần **tăng độ đa dạng** example, không cần thêm example cùng loại.
+> - **Chain-of-thought** có 3 mức: basic ("suy nghĩ từng bước") → guided (chỉ rõ các bước) → structured (tag riêng cho reasoning và answer).
+> - Thinking block là bản tóm tắt và có thể rỗng, nên không bảo đảm audit trail; cần audit đầy đủ thì dùng CoT thủ công trong tag.
+> - Tài liệu dài: đặt tài liệu lên đầu, câu hỏi để sau, yêu cầu quote phần liên quan trước khi trả lời.
 
 ## Định nghĩa
 

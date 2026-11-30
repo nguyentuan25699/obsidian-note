@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 6 · Lesson 6.2
 
 > [!summary] Tóm tắt 1 phút
-> - Khuyến nghị = một phương án + cái giá + bằng chứng từ eval của mình + giới hạn rủi ro.
-> - So model bằng cost per completed task; tách free wins khỏi trade-offs.
-> - Mỗi bậc phức tạp (workflow, agent, multi-agent) phải gọi tên được cái giá.
-> - Số liệu của vendor chỉ cho biết nên test gì, không phải bằng chứng.
-> - Không có thiết kế "không rủi ro"; nâng model là thay đổi hồ sơ rủi ro.
-> - Extended thinking bị 400 từ Claude 4.7. Managed Agents khác Agent SDK ở ai vận hành hạ tầng.
+> - **Khuyến nghị có bằng chứng và có giới hạn** gồm: **một** phương án + **cái giá** (cost, tốc độ, chất lượng, rủi ro) + **bằng chứng** từ eval của chính mình + **giới hạn** những gì có thể hỏng.
+> - Số liệu của vendor chỉ cho biết **nên test gì**, không phải bằng chứng.
+> - So model bằng cost per completed task, không bằng giá/token; tách free wins khỏi trade-off.
+> - Mỗi bậc phức tạp (workflow, agent, multi-agent) phải gọi tên được cái giá. Agent song song không nhanh hơn: tốn 3–10x token, thường lâu hơn, mua độ kỹ.
+> - Không có thiết kế "không rủi ro": phải nêu rủi ro còn lại có giới hạn. Nâng model là thay đổi hồ sơ rủi ro, kiểm lại giới hạn.
+> - Extended thinking có budget trả 400 từ Claude 4.7 trở đi (kể cả Opus 4.8).
+> - Managed Agents khác Agent SDK ở **ai vận hành hạ tầng**.
 
 ## Định nghĩa
 

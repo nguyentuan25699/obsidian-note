@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 5 · Lesson 5.1 (phần 1)
 
 > [!summary] Tóm tắt 1 phút
-> - Chọn guardrail theo kẻ tấn công: user (jailbreak) hay nội dung bên thứ ba (indirect injection).
-> - Screen input bằng Haiku + structured output; screen tự từ chối thì coi là harmful.
-> - Nội dung không tin cậy chỉ đặt trong tool_result, JSON-encode, ghi rõ nguồn.
+> - **Guardrail** chọn theo **kẻ tấn công là ai**, xếp nhiều lớp, không dựa vào một lớp duy nhất.
+> - Jailbreak/direct injection (kẻ tấn công là chính user): harmlessness screen, input validation, system prompt nêu values, xử lý người vi phạm lặp lại.
+> - Indirect injection (kẻ tấn công là nội dung bên thứ ba: web, email, tài liệu, tool result): nội dung không tin cậy chỉ nằm trong `tool_result`, JSON-encode, ghi rõ nguồn. Đưa vào system prompt **không** an toàn hơn.
+> - Screen input bằng Haiku + structured output. Nếu chính screen trả refusal thì đó là verdict **harmful**, không phải lỗi để retry hay cho qua.
+> - Người vi phạm lặp lại → hành động với **tài khoản** (cảnh báo, throttle, ban), không đổi setting toàn cục hay xóa bằng chứng.
 > - Refusal là HTTP 200 với `stop_reason: "refusal"`; rẽ nhánh theo `category`, không parse `explanation`.
-> - Haiku 5.5 không có fallback phía server.
+> - Chỉ Haiku 5.5 không có fallback phía server; đặt `"default"` cũng không làm nó fallback.
 
 ## Định nghĩa
 

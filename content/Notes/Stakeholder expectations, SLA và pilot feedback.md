@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 6 · Lesson 6.3
 
 > [!summary] Tóm tắt 1 phút
-> - Rate limit và spend cap là trần, không phải bảo đảm. Chỉ Priority Tier có mục tiêu 99.5%, cho capacity đã cam kết trên một model version.
-> - Phân biệt: 429 rate limit (có `retry-after`), 429 spend cap (không có `retry-after`, chờ sang tháng), 400 do limit tự đặt.
-> - Sự cố xem ở status.claude.com; capacity constraint không phải outage.
-> - Retirement được báo trước ít nhất 60 ngày; Bedrock và Google Cloud tự đặt lịch riêng.
-> - Kiểm suy giảm theo thứ tự: sự cố → limit → regression đo được → dao động bình thường.
+> - Đặt kỳ vọng dựa trên **trần và mục tiêu, không phải bảo đảm**. Rate limit và spend cap là mức tối đa, không phải capacity giữ chỗ; burst ngắn có thể lỗi dù dưới tổng/phút.
+> - Chỉ **Priority Tier** có mục tiêu uptime 99.5%, và chỉ cho capacity đã cam kết trên một model version. Lời hứa availability = tier + model version + capacity; thiếu một trong ba là nói quá.
+> - Phân biệt lỗi: 429 rate limit (có `retry-after`); 429 spend cap của tier (không có `retry-after`, kéo dài tới 00:00 UTC ngày 1 tháng sau, trừ khi lên tier); 400 do limit tự đặt.
+> - Sự cố xem ở status.claude.com. Thông báo capacity constraint không phải outage và không lên status page.
+> - Retirement báo trước ít nhất 60 ngày, nhưng không áp dụng chung: Bedrock và Google Cloud tự đặt lịch riêng.
+> - User phàn nàn chất lượng giảm: kiểm theo thứ tự sự cố → limit → regression đo được → dao động bình thường; chạy eval so baseline trước khi rollback.
 
 ## Định nghĩa
 

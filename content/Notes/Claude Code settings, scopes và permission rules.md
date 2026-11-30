@@ -13,10 +13,12 @@ related:
 > CCAR-P · Domain 7 · Lesson 7.1 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Thứ tự ưu tiên: managed > `--settings` > project local > shared project > user; mảng permission gộp lại, deny thắng.
-> - Allow chỉ bỏ bước hỏi, không vượt được deny. CLAUDE.md là hướng dẫn, settings mới cưỡng chế.
-> - Managed settings phân phối qua server, MDM hoặc file; mặc định first-wins, kiểm bằng `/status`.
-> - `allowManagedPermissionRulesOnly` khóa permission rule; `disableBypassPermissionsMode` chỉ tắt bypass.
+> - 4 scope: managed, shared project, project local, user. Thứ tự ưu tiên: managed > `--settings` > project local > shared project > user. Giá trị đơn lấy từ scope cao nhất; **mảng permission thì gộp lại**.
+> - **Managed settings** là scope duy nhất dev không ghi đè được, nên là nơi đáng tin để cưỡng chế chính sách. Đừng coi nó là file convention của team.
+> - **Permission rule** = tên tool + specifier: allow (chạy không hỏi), ask (luôn hỏi), deny (chặn). Allow chỉ bỏ bước hỏi, **không vượt được deny**; allow hẹp hơn không khoét ngoại lệ trong deny rộng hơn.
+> - CLAUDE.md là hướng dẫn, không phải kiểm soát bảo mật; muốn chặn thì dùng deny rule.
+> - Managed settings phân phối qua server, MDM hoặc file. Server-managed không đến mọi dev bất kể provider. Có nhiều nguồn thì **không tự gộp**: mặc định first-wins, kiểm bằng `/status`.
+> - `allowManagedPermissionRulesOnly` khóa permission rule về managed; `disableBypassPermissionsMode` chỉ tắt bypass, không ngăn dev nới rule.
 > - `model` trong managed chỉ là mặc định; khóa model bằng `availableModels` + `enforceAvailableModels`.
 
 ## Định nghĩa

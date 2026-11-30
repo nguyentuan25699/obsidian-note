@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.5 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Kho dưới khoảng 200K token: đưa nguyên vào prompt + caching, chưa cần RAG.
-> - Luôn đặt `input_type` (`document`/`query`) khi embed.
-> - Contextual retrieval: gắn ngữ cảnh 50–100 token, riêng cho từng chunk, trước khi embed và trước khi index BM25.
+> - **RAG**: chia tài liệu thành chunk, embed từng chunk, lưu vector database; khi có câu hỏi thì lấy chunk gần nhất đưa vào prompt. Kho dưới khoảng **200K token** thì đưa nguyên vào prompt + caching, chưa cần RAG.
+> - Luôn đặt `input_type` (`document` khi index, `query` khi hỏi); bỏ đi vì "model tự xử lý" là sai.
+> - **Contextual retrieval**: trước khi index, viết ngữ cảnh 50–100 token **riêng cho từng chunk** (không dùng tóm tắt chung của tài liệu), áp cho **cả** embedding lẫn BM25.
 > - Pipeline lúc query: search cả hai index → fusion → rerank → top-k. Gộp đủ các bước giảm 67% tỉ lệ retrieval thất bại trong test của Anthropic.
-> - Citations tắt mặc định: dùng block `search_result` và bật `citations.enabled`.
+> - Chọn k bằng test, không phải "càng ít chunk càng tốt". Quantization hay `output_dimension` chỉ giảm size/cost, không chữa thiếu chunk.
+> - Caching vẫn có ích khi câu hỏi khác nhau; xáo thứ tự chunk giữa các tài liệu thì mất cache hit.
+> - Citations tắt mặc định: dùng block `search_result` và bật `citations.enabled`. Nhớ: voyage-law-2 chỉ 16k; voyage-context-4 cần `contextualized_embed()`; voyage-multimodal-3.5 cần `multimodal_embed()`.
 
 ## Định nghĩa
 

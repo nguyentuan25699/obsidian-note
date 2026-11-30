@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.3
 
 > [!summary] Tóm tắt 1 phút
-> - Câu hỏi phân biệt: ai quyết bước tiếp theo? Code quyết → workflow. Model quyết lúc chạy → agent.
-> - Mặc định là một call đã tối ưu (retrieval + example); chỉ thêm workflow hoặc agent khi đo được là một call chưa đủ.
-> - Prompt chaining (+ gate bằng code), routing, sectioning (các việc khác nhau chạy song song), voting (cùng một việc chạy nhiều lần).
-> - Orchestrator-workers dùng khi subtask chỉ quyết được lúc chạy, theo từng input.
-> - Evaluator-optimizer cần tiêu chí rõ và vòng sửa cải thiện đo được. Check theo rule (JSON hợp lệ, giới hạn ký tự) dùng gate bằng code.
+> - **Augmented LLM**: một model call có thêm retrieval, tools, memory. Đây là "viên gạch" của mọi pattern; pattern chỉ là cách nối các viên gạch.
+> - **Workflow**: LLM và tool chạy theo code path định sẵn. **Agent**: model tự quyết bước tiếp theo lúc chạy, dựa trên kết quả tool.
+> - Câu hỏi phân biệt duy nhất: **ai quyết bước tiếp theo?** Code → workflow; model → agent. Có tool hay có nhiều call chưa đủ để gọi là agent.
+> - Mặc định là **một call đã tối ưu** (retrieval + example). Chỉ thêm workflow hoặc agent khi đo được là một call chưa đủ; "agent tốt hơn nên mặc định dùng agent" là sai.
+> - Các workflow pattern: prompt chaining (thêm gate bằng code giữa các bước), routing (chia theo loại input), sectioning (các việc **khác nhau** chạy song song), voting (**cùng một** việc chạy nhiều lần). Hai check khác nhau chạy song song là sectioning, không phải voting.
+> - Orchestrator-workers chỉ dùng khi subtask **chỉ quyết được lúc chạy**, theo từng input; subtask biết trước thì dùng sectioning.
+> - Evaluator-optimizer cần tiêu chí rõ và vòng sửa cải thiện đo được. Check theo rule (JSON hợp lệ, giới hạn ký tự) là programmatic gate, không phải evaluator-optimizer.
 
 ## Định nghĩa
 

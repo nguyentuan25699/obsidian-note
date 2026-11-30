@@ -13,11 +13,14 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.6
 
 > [!summary] Tóm tắt 1 phút
-> - Chọn theo dữ liệu và cách hỏi: embeddings khớp ý nghĩa, BM25 khớp từ chính xác.
-> - Hybrid trộn bằng weighted RRF, mặc định 80% semantic / 20% BM25; kho nhiều ID thì tăng trọng số BM25.
+> - Không có retrieval tốt nhất mọi nơi; chọn theo **dữ liệu trong kho** và **cách người dùng hỏi**.
+> - **Embeddings** khớp theo ý nghĩa; **BM25** khớp từ chính xác (TF-IDF + chuẩn hóa độ dài + bão hòa tần suất). Hỏi bằng ID, mã lỗi chính xác thì embedding khớp kém → BM25 hoặc hybrid.
+> - **Hybrid** trộn bằng weighted RRF, mặc định 80% semantic / 20% BM25; kho nhiều ID thì tăng trọng số BM25.
 > - Contextual embeddings là bước tăng lớn nhất; reranking thêm 100–200 ms mỗi query.
-> - Dữ liệu đổi nhanh hơn tốc độ dựng index → just-in-time retrieval.
-> - Tool catalog lớn áp cùng logic: `defer_loading`, giữ 3–5 tool hay dùng không defer.
+> - Kho dưới ~200K token không cần RAG chunk + vector.
+> - Dữ liệu đổi nhanh hơn tốc độ dựng index → **just-in-time retrieval**: giữ tham chiếu nhẹ (đường dẫn, query lưu sẵn, link), tải bằng tool khi cần. Search bằng tool không phải lúc nào cũng tốt hơn load sẵn.
+> - Tool catalog lớn áp cùng logic: `defer_loading`, giữ 3–5 tool hay dùng không defer. BM25 tool search có sẵn không phải semantic search; mô tả thưa thì viết custom embedding search tool.
+> - Session dài thì dùng compaction, không tăng `max_tokens` hay upload lại tài liệu.
 
 ## Định nghĩa
 

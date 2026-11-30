@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.6
 
 > [!summary] Tóm tắt 1 phút
-> - 5 pillar: cost, efficiency, performance SLA, productivity, transformation. Mỗi quyết định phải gọi tên pillar và metric chứng minh.
-> - Đo cost per completed task, không đo giá/token.
-> - Lấy free wins trước (caching, cắt token, batch), rồi mới tới trade-off (model, effort, output cap).
-> - Cache-read share trung vị khoảng 84%; dưới khoảng 80% thì nghi cache bị vỡ. Batch giảm 50% nhưng không dùng cho việc có người chờ.
-> - Làm việc cũ nhanh hơn là productivity; transformation là kết quả mà quy trình cũ không làm được.
+> - Giải pháp được biện minh bằng **5 pillar**: cost, efficiency, performance SLA, productivity, transformation. Mỗi quyết định kiến trúc phải nêu được nó đẩy pillar nào và **metric nào chứng minh**; sponsor trả tiền cho kết quả, không cho kiến trúc.
+> - Metric chính: cost → cost per completed task; efficiency → tỉ lệ input đọc từ cache, tokens per task; SLA → response time, TTFT, uptime; productivity → output dùng được trên mỗi run hoặc person-hour; transformation → kết quả mà cách cũ không làm được.
+> - Đo **cost per completed task**, không đo giá/token.
+> - Lấy **free wins** trước (caching, cắt token thừa, batch cho việc hoãn được), sau đó mới tới trade-off (model, effort, output cap).
+> - Cache-read share trung vị khoảng 84%; dưới khoảng 80% thì nghi cache bị vỡ.
+> - Batch giảm 50% nhưng đánh đổi latency, nên không dùng cho việc có người chờ. Fast mode trên model top cho traffic thường volume cao sẽ trượt cost.
+> - Nhân viên làm cùng việc nhanh hơn là **productivity**, chưa phải transformation. Context size, throughput, rate limit hay khảo sát hài lòng không tự chứng minh business value.
 
 ## Định nghĩa
 

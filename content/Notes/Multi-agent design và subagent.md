@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 1 · Lesson 1.4 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Mặc định là một agent. Multi-agent tốn khoảng 3–10x token và thường lâu hơn; cái mua được là độ kỹ, không phải tốc độ.
-> - Chỉ tách khi có: context pollution, việc song song độc lập, hoặc cần chuyên môn hóa (20+ tool, mode xung đột).
-> - Tách theo context, không tách theo role (planner/implementer/tester).
-> - Subagent chỉ thấy brief, nên brief phải có đủ objective, output format, tools, boundaries. Không khai báo `tools` = thừa hưởng mọi tool.
-> - Managed Agents: delegation chỉ 1 cấp, tối đa 25 child thread; subagent predefined bị ghim version.
+> - **Multi-agent**: nhiều instance Claude, mỗi cái có context riêng. Thường gồm một **coordinator** (lập kế hoạch, giao việc, tổng hợp) và các **subagent** (làm việc trong context riêng, trả về kết quả rút gọn).
+> - Câu hỏi quan trọng nhất là **có nên tách không**. Mặc định là một agent; prompt tốt hơn cho một agent thường cho kết quả tương đương.
+> - Cái giá: khoảng **3–10x token** và thường **lâu hơn**. Cái mua được là độ kỹ (coverage), không phải tốc độ hay tiết kiệm.
+> - Chỉ tách khi có lý do: context pollution, việc song song độc lập, hoặc cần chuyên môn hóa (20+ tool, các mode xung đột).
+> - Tách **theo context**, không tách theo role (planner/implementer/tester).
+> - Subagent chỉ thấy brief → brief phải đủ objective, output format, tools, boundaries. Không khai báo `tools` thì subagent **thừa hưởng mọi tool** của parent, không bị giới hạn.
+> - Managed Agents: delegation chỉ **1 cấp** (agent được liệt kê không tự điều phối subagent của nó), tối đa 25 child thread; predefined subagent bị **ghim version**, cập nhật nó không làm coordinator tự dùng bản mới.
 
 ## Định nghĩa
 

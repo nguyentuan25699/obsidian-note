@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 7 · Lesson 7.2 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Explore → plan → implement → commit, mỗi phase một prompt riêng.
-> - Chọn mode: Manual cho code không tin cậy, Accept edits khi implement, Plan để khám phá, Auto cho session dài.
-> - Cho Claude cách tự kiểm tra: test trong prompt, `/goal`, Stop hook, verification subagent.
-> - Quy tắc phải luôn đúng → hook; PreToolUse chặn được, PostToolUse thì không.
-> - Chia sẻ cho team bằng CLAUDE.md, hooks, Skills, MCP; CI dùng `claude -p` hoặc GitHub Action.
+> - **Explore → plan → implement → commit**, mỗi phase một prompt riêng: explore chỉ đọc và giải thích; plan nêu file sẽ đổi và luồng (sửa lúc này rất rẻ); implement build, viết và chạy test; commit với mô tả rõ, mở PR.
+> - Chọn mode: Manual (hỏi trước mỗi lần sửa) cho code không tin cậy, Accept edits khi implement (không hỏi sửa file), Plan để khám phá, Auto cho session dài.
+> - Cho Claude cách **tự kiểm tra**: test trong prompt, `/goal`, Stop hook, verification subagent.
+> - **Hook** là lệnh shell chạy mỗi khi event xảy ra, **bất kể model chọn gì** → dùng cho quy tắc phải luôn đúng. CLAUDE.md chỉ là hướng dẫn, không bảo đảm tuân thủ.
+> - `PreToolUse` chặn được lệnh; `PostToolUse` chạy sau nên không chặn được (hợp cho format code sau khi sửa).
+> - Hook không thêm tool: cho Claude truy cập database thì dùng MCP server. `@` một thư mục chỉ đưa danh sách file, không load nội dung mọi file.
+> - Chia sẻ cho team bằng CLAUDE.md, hooks, Skills, MCP. CI dùng `claude -p` hoặc GitHub Action; workflow có input `prompt` chạy theo trigger, không chờ `@claude`.
 
 ## Định nghĩa
 

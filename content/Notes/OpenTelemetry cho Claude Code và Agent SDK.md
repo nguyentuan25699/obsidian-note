@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 4 · Lesson 4.6 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - 3 tín hiệu (metrics, logs, traces) đều opt-in; tín hiệu không có exporter thì không gửi đi đâu.
-> - Giảm cardinality bằng cách bỏ attribute (vd `session.id`), không phải tăng interval.
+> - 3 tín hiệu OTel riêng biệt, đều **opt-in**: metrics (bao nhiêu, tốn bao nhiêu), log events (chính xác chuyện gì xảy ra), traces (cây span). Mỗi tín hiệu có biến exporter riêng.
+> - Bật telemetry chưa đủ: tín hiệu **không có exporter thì không bao giờ rời process**; OTLP còn cần protocol + endpoint. Traces cần thêm beta flag.
+> - Giảm cardinality bằng cách **bỏ attribute** (vd `session.id`); tăng export interval không giảm số series.
 > - `blocked_on_user` dài = người duyệt chậm. `input_tokens` không gồm token đọc từ cache.
-> - Content gates: nội dung redact mặc định; raw API bodies bao hàm mọi gate khác.
-> - Cấp tổ chức: API traces gửi qua destination HTTPS cổng 443; chặn chi tiêu bằng session budget; báo cáo bằng Usage & Cost Admin API.
+> - Nội dung redact mặc định; raw API bodies bao hàm mọi gate khác. Không phải request nào cũng có span (unsampled, best effort).
+> - Cấp tổ chức: cap USD bằng **session budget**, không poll rồi stop; dùng số session-level, không cộng số từng thread. Báo cáo bằng Usage & Cost Admin API; poll nhanh hơn 1 lần/phút không cho dữ liệu mới hơn.
 
 ## Định nghĩa
 

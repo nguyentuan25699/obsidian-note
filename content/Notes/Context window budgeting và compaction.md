@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 2 · Lesson 2.4 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Mọi thứ dùng chung một window, kể cả tool definitions và phần đã cache; cache chỉ đổi giá.
-> - Chỉ khi riêng input vượt window mới bị 400. API không tự cắt history.
-> - Đo token: cộng cả `input_tokens`, `cache_read_input_tokens`, `cache_creation_input_tokens`.
+> - **Context window là một ngân sách chung**: system prompt, tool definitions, history (gồm tool result, ảnh, tài liệu) và output của turn (gồm extended thinking) đều rút từ cùng một quỹ.
+> - Caching chỉ đổi **giá** của token; prefix đã cache vẫn chiếm chỗ trong window.
+> - Chỉ khi riêng phần input vượt window mới bị lỗi 400. API **không tự cắt** history cũ.
+> - Đo token đúng phải cộng cả `input_tokens`, `cache_read_input_tokens`, `cache_creation_input_tokens`.
 > - Khi trả tool result phải gửi lại thinking block nguyên vẹn, kèm signature.
-> - Session dài: server-side compaction là chính; context editing xóa tool result cũ; mỗi lần xóa hay tóm tắt làm vỡ cache từ điểm đó.
+> - Session dài: **compaction** (tóm tắt các turn cũ, server-side là cách chính) và **context editing** (xóa nội dung theo rule, vd tool result cũ). Mỗi lần xóa hay tóm tắt làm vỡ cache từ điểm đó trở đi.
+> - Bẫy với server-side tool như web search: `cache_read_input_tokens` gồm cả lượt đọc từ call nội bộ của tool (vd context thật 63,000 hiện thành 334,400), làm SDK compaction chạy quá sớm. Chữa: dùng token counting endpoint, hoặc tránh SDK compaction khi dùng nhiều server tool.
 
 ## Định nghĩa
 

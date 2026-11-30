@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 4 · Lesson 4.2
 
 > [!summary] Tóm tắt 1 phút
-> - Test case = input + output + golden answer + điểm của grader.
-> - Dataset phản chiếu phân bố input thật, cộng edge case thêm có chủ đích.
-> - Nhiều case chấm tự động tốt hơn ít case chấm tay; chạy nhiều trial.
-> - Code grader cho cái kiểm được, LLM grader cho cái cần sắc thái, người dùng để hiệu chỉnh.
-> - Chấm kết quả trong môi trường, không chỉ đọc transcript.
+> - **Eval test case** = input + output của model + **golden answer** + điểm của grader. Bạn thiết kế dataset qua input và golden answer, thiết kế framework qua cách chấm.
+> - Dataset phải **phản chiếu phân bố input thật**, cộng edge case thêm có chủ đích (phân tầng). Thêm nhiều case dễ cùng loại không làm dataset dự đoán tốt hơn.
+> - **Volume quan trọng**: nhiều case chấm tự động tốt hơn ít case chấm tay kỹ.
+> - Chạy nhiều trial: thay đổi điểm sau một lần chạy có thể chỉ là nhiễu.
+> - Chọn grader: **code** cho cái kiểm được bằng rule, **LLM** cho cái cần sắc thái (tone, empathy), **người** để hiệu chỉnh. Có LLM grader vẫn cần người hiệu chỉnh định kỳ.
+> - Chấm **kết quả trong môi trường** (vd file, database thực sự đổi), không chỉ đọc transcript. Cosine cao không chứng minh đúng.
 
 ## Định nghĩa
 

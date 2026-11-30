@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 5 · Lesson 5.4 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Processor phụ thuộc surface: Anthropic (API, Platform on AWS, Foundry) hay cloud provider (Bedrock, Google Cloud).
-> - ZDR = không lưu dữ liệu, nhưng vẫn nhận feature không eligible; HIPAA readiness thì trả 400.
-> - HIPAA readiness cần BAA, là vĩnh viễn, chỉ phủ đúng org đã chấp nhận và feature eligible.
-> - GDPR đến từ DPA nằm sẵn trong Commercial Terms.
-> - Residency: `inference_geo` đặt theo request, workspace geo cố định khi tạo; inference chỉ ở US giá 1.1x.
-> - FedRAMP chứng nhận môi trường (C4G, Bedrock GovCloud, Vertex Assured Workloads), không chứng nhận model.
+> - **Processor phụ thuộc surface**: Anthropic xử lý trên Claude API, Platform on AWS (tính tiền qua AWS Marketplace nhưng Anthropic vận hành), Microsoft Foundry; cloud provider xử lý trên Bedrock và Google Cloud Agent Platform, nên theo điều khoản của provider dù chạy model Claude.
+> - **ZDR**: không lưu prompt và response sau khi trả response, nhưng **vẫn nhận** request dùng feature không eligible. Chỉ **HIPAA readiness** mới trả 400 cho feature đó.
+> - HIPAA readiness cần BAA, là **vĩnh viễn** (không bật thử rồi tắt), chỉ phủ đúng org đã chấp nhận và feature eligible. Không phủ Workbench hay Enterprise mặc định. Org HIPAA-ready không cần thêm ZDR: bỏ feature đi.
+> - Pilot Covered Model trong org ZDR: bật retention 30 ngày cho một workspace (override theo workspace).
+> - GDPR: DPA nằm sẵn trong Commercial Terms.
+> - Residency: `inference_geo` đặt theo request; workspace geo **cố định khi tạo**. Inference chỉ ở US giá 1.1x.
+> - FedRAMP chứng nhận **môi trường** (C4G, Bedrock GovCloud, Vertex Assured Workloads), không chứng nhận model; gọi model qua đường khác không thừa hưởng FedRAMP.
 
 ## Định nghĩa
 

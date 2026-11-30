@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.2 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - HTTP transport dùng OAuth 2.1; STDIO lấy credential từ environment.
-> - Token gắn audience của một server. Chuyển tiếp token sang dịch vụ khác là token passthrough (confused deputy).
-> - 401 = cần token; 403 `insufficient_scope` = step-up với hợp các scope.
-> - Thứ tự đăng ký client: pre-registered → CIMD → DCR (deprecated) → hỏi user.
-> - Credential theo từng user (vault); giữ secret ngoài agent: inject tại egress, proxy terminate TLS, không dựa vào `HTTP_PROXY`.
-> - Thứ tự permission: hooks → deny → ask → mode → allow → canUseTool. Kiểm soát phải thấy mọi call thì đặt trong hook.
+> - MCP qua HTTP dùng **OAuth 2.1**; STDIO lấy credential từ environment.
+> - **Audience-bound token**: token cấp cho đúng một MCP server (theo canonical URI). Server phải từ chối token của server khác và **không chuyển tiếp** token sang dịch vụ khác; chuyển tiếp là token passthrough (confused deputy), tăng thời hạn hay ký mạnh hơn không chữa được.
+> - **Per-user identity**: agent hành động với danh nghĩa từng user bằng token của chính user đó, không dùng service account chung. Credential lưu theo từng user (vault).
+> - 401 = cần token; 403 `insufficient_scope` = step-up với hợp các scope. Thứ tự đăng ký client: pre-registered → CIMD → DCR (deprecated) → hỏi user.
+> - Giữ secret ngoài tầm agent: inject tại egress, proxy terminate TLS. Biến môi trường proxy (`HTTP_PROXY`) **không** ép được mọi traffic qua proxy.
+> - Thứ tự permission: hooks → deny → ask → mode → allow → canUseTool. Kiểm soát cần thấy **mọi** call thì đặt trong hook; `canUseTool` chỉ thấy call chưa được quyết ở bước trước.
+> - `allowed_tools` không giới hạn agent dưới bypass; chặn thì dùng `disallowed_tools` (deny luôn có hiệu lực). `plan` và `bypassPermissions` khác nhau với việc sửa file.
 
 ## Định nghĩa
 

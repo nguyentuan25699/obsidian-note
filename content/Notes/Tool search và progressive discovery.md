@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.8
 
 > [!summary] Tóm tắt 1 phút
-> - Load hết definitions từ đầu tốn context và làm chọn tool kém; tool search chỉ load tool cần.
-> - Defer bằng `defer_loading: true`, nhưng mỗi request vẫn phải gửi đủ definitions.
-> - Không bao giờ defer search tool; giữ 3–5 tool hay dùng ở dạng không defer.
-> - `ENABLE_TOOL_SEARCH=auto` chỉ defer khi definitions vượt ngưỡng (10% context window).
-> - Đáng dùng khi khoảng 20+ tool; catalog nhỏ mà request nào cũng dùng thì load thẳng.
+> - **Monolithic**: mọi tool definition load vào **mọi** request. **Progressive discovery**: chỉ giữ "lối vào" nhẹ (một search tool, hoặc name + description của Skill), definition đầy đủ load khi cần.
+> - Tool definition chiếm context như message: load hết từ đầu vừa tốn context vừa làm chọn tool kém.
+> - Defer bằng `defer_loading: true`, nhưng mỗi request **vẫn phải gửi** đủ definitions.
+> - Không bao giờ defer chính search tool; giữ 3–5 tool hay dùng ở dạng không defer.
+> - `ENABLE_TOOL_SEARCH=auto` **không** có nghĩa luôn defer: chỉ defer khi definitions vượt ngưỡng (10% context window).
+> - Đáng dùng khi có khoảng 20+ tool; catalog nhỏ mà request nào cũng dùng thì load thẳng.
+> - Prompt caching không giải quyết bloat (chỉ giảm giá). Rút gọn mô tả bằng tay không chữa số lượng tool lớn, còn làm search khớp kém.
 
 ## Định nghĩa
 

@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.1
 
 > [!summary] Tóm tắt 1 phút
-> - Quá nhiều tool làm agent chọn sai; độ chính xác chọn tool giảm khi load quá khoảng 30–50 tool.
-> - Gộp tool trùng, namespace theo service, scope tool cho từng agent.
-> - `allowedTools` chỉ pre-approve, không giới hạn. Cấu hình headless khép kín = allowlist + `dontAsk`.
-> - Subagent không khai báo `tools` = thừa hưởng tất cả. Ghi chú trong CLAUDE.md không giữ tool ra ngoài được.
-> - Tool search cho catalog lớn; prompt caching chỉ giảm giá, không giảm bloat.
+> - **Capability bloat**: agent có **nhiều tool hơn việc cần** (trùng nhau, không dùng, mô tả mơ hồ, MCP server không bao giờ gọi). Bloat làm agent chọn tool **kém chính xác hơn**, không giỏi hơn; độ chính xác giảm khi load quá khoảng 30–50 tool.
+> - Cách sửa: gộp tool trùng, namespace theo service, scope tool riêng cho từng agent.
+> - Chọn nhầm giữa hai tool giống nhau phải **gộp hoặc namespace**; tool search không chữa được lỗi này.
+> - `allowedTools` chỉ **pre-approve**, không giới hạn agent. Muốn khép kín (vd CI headless) thì allowlist + `dontAsk`, hoặc dùng `disallowedTools`.
+> - Subagent không khai báo `tools` thì thừa hưởng tất cả, không tự nhận tập con. Ghi chú trong CLAUDE.md không giữ tool ra ngoài được.
+> - `bypassPermissions` + denylist không an toàn vì fail open.
+> - Catalog lớn thì dùng tool search. Prompt caching chỉ giảm giá, không giảm bloat.
 
 ## Định nghĩa
 

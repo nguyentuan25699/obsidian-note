@@ -13,11 +13,12 @@ related:
 > CCAR-P · Domain 7 · Lesson 7.3 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Chẩn đoán từ cái đã load (`/status`, `/hooks`, `/mcp`, `/permissions`, `/doctor`), không từ file đã viết.
-> - Nhiều lỗi không báo gì: pattern Bash không khớp, matcher sai hoa thường, matcher dạng mảng làm cả file hook không load.
-> - MCP: failed (đường dẫn tương đối), disabled (chưa duyệt), connected zero tools (Reconnect, đọc stderr).
-> - Khoanh vùng bằng safe mode hoặc thư mục config sạch.
-> - Phân loại lỗi trước khi retry: 529 là tạm thời, 429 spend cap không tự hết, autocompact thrashing phải đổi input.
+> - Nguyên tắc: **chẩn đoán từ cái đã load, không từ cái bạn đã viết**. File trên đĩa chỉ cho thấy ý định; hỏi session đang chạy bằng `/status`, `/hooks`, `/mcp`, `/permissions`, `/doctor`.
+> - "Được đọc" không có nghĩa "có hiệu lực": setting project có thể bị file local đè.
+> - Nhiều lỗi **không báo gì**: pattern Bash không khớp, matcher sai hoa thường hoặc chính tả, đường dẫn tương đối. Matcher dạng mảng dưới `PreToolUse` làm **cả file hook** không load.
+> - MCP: failed (thường do đường dẫn tương đối), disabled (chưa duyệt), connected nhưng zero tools (không phải lỗi đường dẫn hay duyệt: Reconnect rồi đọc stderr).
+> - Khoanh vùng bằng safe mode hoặc thư mục config sạch. Safe mode vẫn giữ permission và lựa chọn model; lỗi còn trong safe mode thì xem permission, `/status`, môi trường.
+> - **Phân loại lỗi trước khi retry**: 529 là tạm thời; 429 spend cap không tự hết và không được retry; autocompact thrashing phải đổi input (đọc theo đoạn, `/compact` có trọng tâm, subagent), không phải compact thêm.
 
 ## Định nghĩa
 

@@ -13,11 +13,13 @@ related:
 > CCAR-P · Domain 5 · Lesson 5.5 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - Bias vào từ training data, prompt/example, retrieval corpus, eval set.
-> - Fairness phải đo theo từng nhóm; bỏ tên nhóm khỏi prompt không làm output công bằng.
-> - Sửa bằng cách chuẩn hóa các yếu tố quyết định, rồi test lại với nhiều cách diễn đạt.
-> - Độ tự tin phải khớp bằng chứng; tôn trọng epistemic autonomy của user.
-> - Disclosure là trách nhiệm của builder. Watermark chỉ là một tín hiệu: có dấu không chứng minh tác giả, không có dấu gần như không chứng minh gì.
+> - **Inherited bias**: hệ thống tái tạo bất cứ điều gì input coi là bình thường. Input gồm training data, prompt/example, tài liệu retrieve, test case.
+> - Fairness **chỉ tồn tại ở chỗ đã có người đo** cho từng nhóm bị ảnh hưởng. Thiết kế của Claude không tự bảo đảm; bỏ tên nhóm khỏi prompt không làm output công bằng.
+> - Đáp án đúng: **chuẩn hóa yếu tố quyết định rồi test lại** với nhiều cách diễn đạt. Đáp án chỉ công bố, che giấu hay hạn chế phân phối output là bẫy.
+> - Acceptance test đạt chưa đủ để ship: kiểm xem ai bị loại trước.
+> - Độ tự tin phải khớp bằng chứng: mục tiêu là không chắc được hiệu chỉnh đúng, không phải trả rỗng khi không chắc. Tôn trọng epistemic autonomy của user.
+> - **AI disclosure** là trách nhiệm của team làm sản phẩm; dấu của nhà cung cấp model không chuyển trách nhiệm đó đi.
+> - Watermark chỉ là một tín hiệu: phát hiện được dấu không chứng minh Claude là tác giả gốc, và không phải output nào cũng có cả hai dấu trên mọi nền tảng.
 
 ## Định nghĩa
 

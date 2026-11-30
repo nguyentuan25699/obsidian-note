@@ -13,12 +13,13 @@ related:
 > CCAR-P · Domain 2 · Lesson 2.2 (2 phần)
 
 > [!summary] Tóm tắt 1 phút
-> - System prompt đặt role trước, rồi mới tới rule, scenario, output format; mỗi rule nên kèm lý do.
-> - Template = phần cố định + slot biến có tag. Prefill không còn được hỗ trợ từ Claude 4.6.
-> - Jailbreak: screen input bằng model nhẹ + structured output, có câu từ chối cố định, xử lý người vi phạm lặp lại.
-> - Nội dung bên thứ ba chỉ đặt trong tool_result và coi là dữ liệu không tin cậy; chỉ dẫn của bạn đặt ở user turn sau đó.
-> - Hallucination: cho phép nói "không biết", quote trước với tài liệu dài, rút claim không có quote.
-> - Chống lộ prompt không miễn phí; cách tốt nhất là không đưa chi tiết không cần.
+> - **System prompt role-first**: đặt vai trò trước (Claude là ai, để làm gì), rồi mới tới rule, scenario, output format. Trong Messages API nó nằm ở tham số `system`, tách khỏi `messages`.
+> - Rule nên kèm lý do; rule "NEVER" trơn không phải cách ràng buộc mạnh nhất.
+> - **Prompt template** = phần cố định (role, rule) + slot biến có tag (câu hỏi user, dữ liệu retrieve). Prefill không còn được hỗ trợ từ Claude 4.6, nên ép format bằng instruction và example.
+> - **Guardrail** chọn theo threat model. Jailbreak: screen input bằng **model nhẹ + structured output** (không dùng model lớn nhất hai lần), có câu từ chối cố định, xử lý người vi phạm lặp lại.
+> - Nội dung bên thứ ba (tài liệu retrieve, web) đặt trong `tool_result` và coi là không tin cậy; không đặt trong system prompt. Chỉ dẫn của bạn gửi ở user turn sau, không nhét vào `tool_result`.
+> - Hallucination: cho phép nói "không biết", quote trước với tài liệu dài, rút claim không có quote. Yêu cầu model "tự tin, đừng rào đón" là sai.
+> - Chống lộ prompt **không miễn phí** (có thể giảm hiệu năng); cách tốt nhất là không đưa chi tiết không cần. Quyền cấp theo least privilege, không cấp rộng "cho đỡ hỏi".
 
 ## Định nghĩa
 

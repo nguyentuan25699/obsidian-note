@@ -13,12 +13,15 @@ related:
 > CCAR-P · Domain 3 · Lesson 3.7
 
 > [!summary] Tóm tắt 1 phút
-> - Direct tool khi một app sở hữu hệ thống; MCP server khi nhiều client dùng chung; another agent khi cần phán đoán và toolset riêng.
-> - Trong MCP chỉ Tools do model gọi; Resources do app điều khiển, Prompts do user.
-> - Entry chỉ có `url` mà không có `type` bị Claude Code đọc là stdio.
-> - Client SDK không có agent loop; Agent SDK có.
-> - MCP connector của Messages API: chỉ server remote qua HTTPS, chỉ có tools.
-> - Subagent cùng session dùng chung credential và filesystem.
+> - 3 cách nối Claude với hệ thống ngoài, khác ở ai bảo trì, bao nhiêu client dùng lại, và bên kia có bao nhiêu "phán đoán":
+> - **Direct tool**: app tự định nghĩa tool với `input_schema` và tự chạy. Hợp khi một app sở hữu hệ thống và kiểm soát schema.
+> - **MCP server**: tích hợp sau một protocol chuẩn, là **điểm tích hợp dùng chung** cho nhiều client. Hợp khi nhiều client cần, hoặc vendor đã có server.
+> - **Another agent**: giao việc cho agent có phán đoán và toolset riêng, đọc báo cáo thay vì điều khiển từng bước.
+> - Trong MCP chỉ **Tools** do model gọi; Resources do app điều khiển, Prompts do user chọn.
+> - Entry chỉ có `url` mà thiếu `type` bị Claude Code đọc là stdio, nên hỏng.
+> - Client SDK **không** có agent loop; Agent SDK có.
+> - MCP connector của Messages API: chỉ server remote qua HTTPS (không khởi chạy process local), và chỉ expose tools.
+> - Subagent chỉ delegation 1 cấp; subagent cùng session dùng chung credential và filesystem, nên delegation không cô lập quyền.
 
 ## Định nghĩa
 
